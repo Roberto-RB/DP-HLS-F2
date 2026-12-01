@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<cf:model cf:cpu="x86" cf:partition="0" cf:prefix="p_0_" cf:name="dr" xd:type="design" xmlns:xd="http://www.xilinx.com/xd" xmlns:cf="http://www.xilinx.com/connections">
+  <cf:block cf:name="hwblk_seq_align_multiple_static">
+    <cf:port cf:name="s_axi_control" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="querys" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="references" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="query_lengths" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="reference_lengths" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="penalties" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="tb_is" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="tb_js" cf:portType="stream" cf:direction="in"/>
+    <cf:port cf:name="tb_streams" cf:portType="stream" cf:direction="in"/>
+  </cf:block>
+  <cf:block cf:name="swblk_seq_align_multiple_static">
+    <cf:port cf:name="s_axi_control" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="querys" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="references" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="query_lengths" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="reference_lengths" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="penalties" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="tb_is" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="tb_js" cf:portType="stream" cf:direction="out"/>
+    <cf:port cf:name="tb_streams" cf:portType="stream" cf:direction="out"/>
+  </cf:block>
+  <cf:comp cf:name="aws-vu47p-f2_xdma-shell-v00000000" xd:componentRef="aws-vu47p-f2_xdma-shell-v00000000" xd:clockId="0"/>
+  <cf:comp cf:name="seq_align_multiple_static_1" xd:componentRef="seq_align_multiple_static" xd:clockId="0">
+    <xd:clock xd:name="ap_clk" xd:frequency="300000000" xd:refClockId="0"/>
+  </cf:comp>
+  <cf:instance cf:name="hwinst_seq_align_multiple_static_1" cf:blockName="hwblk_seq_align_multiple_static" cf:compName="seq_align_multiple_static_1">
+    <cf:portMap cf:blockPort="s_axi_control" cf:compPort="s_axi_control" xd:register="0x0"/>
+    <cf:portMap cf:blockPort="querys" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x10"/>
+    <cf:portMap cf:blockPort="references" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x1C"/>
+    <cf:portMap cf:blockPort="query_lengths" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x28"/>
+    <cf:portMap cf:blockPort="reference_lengths" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x34"/>
+    <cf:portMap cf:blockPort="penalties" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x40"/>
+    <cf:portMap cf:blockPort="tb_is" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x4C"/>
+    <cf:portMap cf:blockPort="tb_js" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x58"/>
+    <cf:portMap cf:blockPort="tb_streams" cf:compPort="m_axi_gmem" cf:ctrlPort="s_axi_control" xd:register="0x64"/>
+  </cf:instance>
+  <cf:instance cf:name="swinst_seq_align_multiple_static_1" cf:blockName="swblk_seq_align_multiple_static" cf:compName="aws-vu47p-f2_xdma-shell-v00000000">
+    <cf:portMap cf:blockPort="s_axi_control" cf:compPort="ict_ctrl_user_2_slr2_M01_AXI"/>
+    <cf:portMap cf:blockPort="querys" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+    <cf:portMap cf:blockPort="references" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+    <cf:portMap cf:blockPort="query_lengths" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+    <cf:portMap cf:blockPort="reference_lengths" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+    <cf:portMap cf:blockPort="penalties" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+    <cf:portMap cf:blockPort="tb_is" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+    <cf:portMap cf:blockPort="tb_js" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+    <cf:portMap cf:blockPort="tb_streams" cf:compPort="sdx_memory_subsystem_0" cf:ctrlPort="ict_ctrl_user_2_slr2_M01_AXI" cf:sptag="DDR[0]"/>
+  </cf:instance>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="s_axi_control" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="s_axi_control">
+    <cf:dataMover cf:compName="aws-vu47p-f2_xdma-shell-v00000000" cf:softwareLib="axi_lite"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="querys" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="querys">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="references" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="references">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="query_lengths" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="query_lengths">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="reference_lengths" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="reference_lengths">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="penalties" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="penalties">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="tb_is" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="tb_is">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="tb_js" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="tb_js">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+  <cf:connection cf:srcInst="swinst_seq_align_multiple_static_1" cf:srcPort="tb_streams" cf:dstInst="hwinst_seq_align_multiple_static_1" cf:dstPort="tb_streams">
+    <cf:dataMover cf:compName="seq_align_multiple_static_1" cf:softwareLib="zero_copy"/>
+  </cf:connection>
+</cf:model>

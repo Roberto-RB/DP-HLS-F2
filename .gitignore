@@ -110,3 +110,8 @@ vitis_projects
 /demo/global_affine/output/compile/*
 /demo/global_affine/output/cosim/*
 /cosim_outputs/
+# DP-HLS-F2 (UCC 2026 artifacts)
+builds/
+hls_runs/
+!/data/
+__pycache__/

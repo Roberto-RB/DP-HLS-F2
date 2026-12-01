@@ -1,0 +1,101 @@
+item,variant,n_pe,n_b,n_k,max_q,max_r,metric,value,unit,build_dir,build_date,report_file,paper_item,note
+link,original,256,1,1,1024,1024,fmax,155.5,MHz,global_affine_1024_1024_1024_256_1_1,,v++_seq_align_kernel.link.log,table1; energy,AUTO-FREQ-SCALING-04
+link,original,256,1,1,1024,1024,gcups_peak,39.8080,GCUPS,global_affine_1024_1024_1024_256_1_1,,v++_seq_align_kernel.link.log,table1; energy,derived: N_PE x N_K x Fmax
+link,original,256,1,1,1024,1024,lut_pct,4.77,%,global_affine_1024_1024_1024_256_1_1,Jun 22 10:34:00 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,original,256,1,1,1024,1024,bram_pct,13.17,%,global_affine_1024_1024_1024_256_1_1,Jun 22 10:34:00 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,original,256,1,1,1024,1024,wns_300mhz,-3.097,ns,global_affine_1024_1024_1024_256_1_1,Jun 22 10:33:52 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table1; energy,slack against the platform's 300 MHz kernel clock
+link,original,256,2,1,1024,1024,fmax,135.0,MHz,global_affine_1024_1024_1024_256_1_2,,v++_seq_align_kernel.link.log,energy,AUTO-FREQ-SCALING-04
+link,original,256,2,1,1024,1024,gcups_peak,34.5600,GCUPS,global_affine_1024_1024_1024_256_1_2,,v++_seq_align_kernel.link.log,energy,derived: N_PE x N_K x Fmax
+link,original,256,2,1,1024,1024,lut_pct,9.32,%,global_affine_1024_1024_1024_256_1_2,Jun 22 18:12:47 2026,impl_1_kernel_util_routed.rpt,energy,% of the user budget
+link,original,256,2,1,1024,1024,bram_pct,26.29,%,global_affine_1024_1024_1024_256_1_2,Jun 22 18:12:47 2026,impl_1_kernel_util_routed.rpt,energy,% of the user budget
+link,original,256,2,1,1024,1024,wns_300mhz,-4.069,ns,global_affine_1024_1024_1024_256_1_2,Jun 22 18:12:30 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,energy,slack against the platform's 300 MHz kernel clock
+link,original,256,4,1,1024,1024,fmax,118.8,MHz,global_affine_1024_1024_1024_256_1_4,,v++_seq_align_kernel.link.log,table1; energy,AUTO-FREQ-SCALING-04
+link,original,256,4,1,1024,1024,gcups_peak,30.4128,GCUPS,global_affine_1024_1024_1024_256_1_4,,v++_seq_align_kernel.link.log,table1; energy,derived: N_PE x N_K x Fmax
+link,original,256,4,1,1024,1024,lut_pct,18.39,%,global_affine_1024_1024_1024_256_1_4,Jun 22 18:52:05 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,original,256,4,1,1024,1024,bram_pct,52.48,%,global_affine_1024_1024_1024_256_1_4,Jun 22 18:52:05 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,original,256,4,1,1024,1024,wns_300mhz,-5.079,ns,global_affine_1024_1024_1024_256_1_4,Jun 22 18:51:35 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table1; energy,slack against the platform's 300 MHz kernel clock
+link,original,256,8,1,1024,1024,status,fail,,global_affine_1024_1024_1024_256_1_8,,v++_seq_align_kernel.link.log,table1,"UTLZ-1: RAMB18 and RAMB36/FIFO (4059 required, 4032 available)"
+link,original,256,16,1,1024,1024,status,fail,,global_affine_1024_1024_1024_256_1_16,,v++_seq_align_kernel.link.log,table1,"UTLZ-1: LUT as Distributed RAM (699146 required, 600536 available)"
+link,hbm,256,1,1,1024,1024,fmax,155.1,MHz,global_affine_1024_hbm_1024_1024_256_1_1,,v++_seq_align_kernel.link.log,table1,AUTO-FREQ-SCALING-04
+link,hbm,256,1,1,1024,1024,gcups_peak,39.7056,GCUPS,global_affine_1024_hbm_1024_1024_256_1_1,,v++_seq_align_kernel.link.log,table1,derived: N_PE x N_K x Fmax
+link,hbm,256,1,1,1024,1024,lut_pct,5.05,%,global_affine_1024_hbm_1024_1024_256_1_1,Sep  9 06:01:38 2026,impl_1_kernel_util_routed.rpt,table1,% of the user budget
+link,hbm,256,1,1,1024,1024,bram_pct,14.32,%,global_affine_1024_hbm_1024_1024_256_1_1,Sep  9 06:01:38 2026,impl_1_kernel_util_routed.rpt,table1,% of the user budget
+link,hbm,256,1,1,1024,1024,wns_300mhz,-3.112,ns,global_affine_1024_hbm_1024_1024_256_1_1,Sep  9 06:01:28 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table1,slack against the platform's 300 MHz kernel clock
+link,hbm,256,4,1,1024,1024,fmax,157.8,MHz,global_affine_1024_hbm_1024_1024_256_1_4,,v++_seq_align_kernel.link.log,table1,AUTO-FREQ-SCALING-04
+link,hbm,256,4,1,1024,1024,gcups_peak,40.3968,GCUPS,global_affine_1024_hbm_1024_1024_256_1_4,,v++_seq_align_kernel.link.log,table1,derived: N_PE x N_K x Fmax
+link,hbm,256,4,1,1024,1024,lut_pct,5.26,%,global_affine_1024_hbm_1024_1024_256_1_4,Sep  9 06:04:24 2026,impl_1_kernel_util_routed.rpt,table1,% of the user budget
+link,hbm,256,4,1,1024,1024,bram_pct,14.32,%,global_affine_1024_hbm_1024_1024_256_1_4,Sep  9 06:04:24 2026,impl_1_kernel_util_routed.rpt,table1,% of the user budget
+link,hbm,256,4,1,1024,1024,wns_300mhz,-3.001,ns,global_affine_1024_hbm_1024_1024_256_1_4,Sep  9 06:04:14 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table1,slack against the platform's 300 MHz kernel clock
+link,hbm,256,8,1,1024,1024,fmax,154.9,MHz,global_affine_1024_hbm_1024_1024_256_1_8,,v++_seq_align_kernel.link.log,table1; energy,AUTO-FREQ-SCALING-04
+link,hbm,256,8,1,1024,1024,gcups_peak,39.6544,GCUPS,global_affine_1024_hbm_1024_1024_256_1_8,,v++_seq_align_kernel.link.log,table1; energy,derived: N_PE x N_K x Fmax
+link,hbm,256,8,1,1024,1024,lut_pct,5.62,%,global_affine_1024_hbm_1024_1024_256_1_8,Jun 24 20:10:51 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,hbm,256,8,1,1024,1024,bram_pct,14.32,%,global_affine_1024_hbm_1024_1024_256_1_8,Jun 24 20:10:51 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,hbm,256,8,1,1024,1024,wns_300mhz,-3.121,ns,global_affine_1024_hbm_1024_1024_256_1_8,Jun 24 20:10:39 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table1; energy,slack against the platform's 300 MHz kernel clock
+link,hbm,256,16,1,1024,1024,fmax,157.5,MHz,global_affine_1024_hbm_1024_1024_256_1_16,,v++_seq_align_kernel.link.log,table1; table2; energy,AUTO-FREQ-SCALING-04
+link,hbm,256,16,1,1024,1024,gcups_peak,40.3200,GCUPS,global_affine_1024_hbm_1024_1024_256_1_16,,v++_seq_align_kernel.link.log,table1; table2; energy,derived: N_PE x N_K x Fmax
+link,hbm,256,16,1,1024,1024,lut_pct,6.39,%,global_affine_1024_hbm_1024_1024_256_1_16,Jun 24 20:14:46 2026,impl_1_kernel_util_routed.rpt,table1; table2; energy,% of the user budget
+link,hbm,256,16,1,1024,1024,bram_pct,14.32,%,global_affine_1024_hbm_1024_1024_256_1_16,Jun 24 20:14:46 2026,impl_1_kernel_util_routed.rpt,table1; table2; energy,% of the user budget
+link,hbm,256,16,1,1024,1024,wns_300mhz,-3.013,ns,global_affine_1024_hbm_1024_1024_256_1_16,Jun 24 20:14:34 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table1; table2; energy,slack against the platform's 300 MHz kernel clock
+link,hbm,256,32,1,1024,1024,fmax,147.7,MHz,global_affine_1024_hbm_1024_1024_256_1_32,,v++_seq_align_kernel.link.log,table1; energy,AUTO-FREQ-SCALING-04
+link,hbm,256,32,1,1024,1024,gcups_peak,37.8112,GCUPS,global_affine_1024_hbm_1024_1024_256_1_32,,v++_seq_align_kernel.link.log,table1; energy,derived: N_PE x N_K x Fmax
+link,hbm,256,32,1,1024,1024,lut_pct,7.80,%,global_affine_1024_hbm_1024_1024_256_1_32,Jun 25 00:09:18 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,hbm,256,32,1,1024,1024,bram_pct,14.32,%,global_affine_1024_hbm_1024_1024_256_1_32,Jun 25 00:09:18 2026,impl_1_kernel_util_routed.rpt,table1; energy,% of the user budget
+link,hbm,256,32,1,1024,1024,wns_300mhz,-3.436,ns,global_affine_1024_hbm_1024_1024_256_1_32,Jun 25 00:09:04 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table1; energy,slack against the platform's 300 MHz kernel clock
+link,hbm,256,16,4,1024,1024,fmax,126.9,MHz,global_affine_hbm_cu4_1024_1024_256_4_16,,v++_seq_align_kernel.link.log,table2; energy,AUTO-FREQ-SCALING-04
+link,hbm,256,16,4,1024,1024,gcups_peak,129.9456,GCUPS,global_affine_hbm_cu4_1024_1024_256_4_16,,v++_seq_align_kernel.link.log,table2; energy,derived: N_PE x N_K x Fmax
+link,hbm,256,16,4,1024,1024,lut_pct,25.84,%,global_affine_hbm_cu4_1024_1024_256_4_16,Jun 25 17:28:15 2026,impl_1_kernel_util_routed.rpt,table2; energy,% of the user budget
+link,hbm,256,16,4,1024,1024,bram_pct,57.34,%,global_affine_hbm_cu4_1024_1024_256_4_16,Jun 25 17:28:15 2026,impl_1_kernel_util_routed.rpt,table2; energy,% of the user budget
+link,hbm,256,16,4,1024,1024,wns_300mhz,-4.544,ns,global_affine_hbm_cu4_1024_1024_256_4_16,Jun 25 17:27:37 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,table2; energy,slack against the platform's 300 MHz kernel clock
+link,hbm,256,16,1,2048,2048,fmax,85.3,MHz,global_affine_hbm_maxq_2048_2048_256_1_16,,v++_seq_align_kernel.link.log,energy,AUTO-FREQ-SCALING-04
+link,hbm,256,16,1,2048,2048,gcups_peak,21.8368,GCUPS,global_affine_hbm_maxq_2048_2048_256_1_16,,v++_seq_align_kernel.link.log,energy,derived: N_PE x N_K x Fmax
+link,hbm,256,16,1,2048,2048,lut_pct,6.85,%,global_affine_hbm_maxq_2048_2048_256_1_16,Jun 25 02:26:52 2026,impl_1_kernel_util_routed.rpt,energy,% of the user budget
+link,hbm,256,16,1,2048,2048,bram_pct,52.88,%,global_affine_hbm_maxq_2048_2048_256_1_16,Jun 25 02:26:52 2026,impl_1_kernel_util_routed.rpt,energy,% of the user budget
+link,hbm,256,16,1,2048,2048,wns_300mhz,-8.390,ns,global_affine_hbm_maxq_2048_2048_256_1_16,Jun 25 02:26:40 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,energy,slack against the platform's 300 MHz kernel clock
+link,original_ddr0,256,1,1,1024,1024,fmax,153.0,MHz,ddr0_control/nb1_ddr,,v++_seq_align_kernel.link.log,ddr0 control,AUTO-FREQ-SCALING-04
+link,original_ddr0,256,1,1,1024,1024,gcups_peak,39.1680,GCUPS,ddr0_control/nb1_ddr,,v++_seq_align_kernel.link.log,ddr0 control,derived: N_PE x N_K x Fmax
+link,original_ddr0,256,1,1,1024,1024,lut_pct,4.89,%,ddr0_control/nb1_ddr,Oct 29 23:16:35 2026,impl_1_kernel_util_routed.rpt,ddr0 control,% of the user budget
+link,original_ddr0,256,1,1,1024,1024,bram_pct,13.62,%,ddr0_control/nb1_ddr,Oct 29 23:16:35 2026,impl_1_kernel_util_routed.rpt,ddr0 control,% of the user budget
+link,original_ddr0,256,1,1,1024,1024,wns_300mhz,-3.200,ns,ddr0_control/nb1_ddr,Oct 29 23:16:20 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,ddr0 control,slack against the platform's 300 MHz kernel clock
+link,original_ddr0,256,4,1,1024,1024,fmax,113.1,MHz,ddr0_control/nb4_ddr,,v++_seq_align_kernel.link.log,ddr0 control,AUTO-FREQ-SCALING-04
+link,original_ddr0,256,4,1,1024,1024,gcups_peak,28.9536,GCUPS,ddr0_control/nb4_ddr,,v++_seq_align_kernel.link.log,ddr0 control,derived: N_PE x N_K x Fmax
+link,original_ddr0,256,4,1,1024,1024,lut_pct,18.86,%,ddr0_control/nb4_ddr,Oct 30 00:04:05 2026,impl_1_kernel_util_routed.rpt,ddr0 control,% of the user budget
+link,original_ddr0,256,4,1,1024,1024,bram_pct,54.27,%,ddr0_control/nb4_ddr,Oct 30 00:04:05 2026,impl_1_kernel_util_routed.rpt,ddr0 control,% of the user budget
+link,original_ddr0,256,4,1,1024,1024,wns_300mhz,-5.501,ns,ddr0_control/nb4_ddr,Oct 30 00:03:33 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,ddr0 control,slack against the platform's 300 MHz kernel clock
+link,original_ddr0,256,8,1,1024,1024,status,fail,,ddr0_control/nb8_ddr,,v++_seq_align_kernel.link.log,ddr0 control,"UTLZ-1: RAMB18 and RAMB36/FIFO (4190 required, 4032 available)"
+link,original_hbm0_relink,256,1,1,1024,1024,fmax,155.5,MHz,ddr0_control/nb1_ctrl,,v++_seq_align_kernel.link.log,ddr0 control,AUTO-FREQ-SCALING-04
+link,original_hbm0_relink,256,1,1,1024,1024,gcups_peak,39.8080,GCUPS,ddr0_control/nb1_ctrl,,v++_seq_align_kernel.link.log,ddr0 control,derived: N_PE x N_K x Fmax
+link,original_hbm0_relink,256,1,1,1024,1024,lut_pct,4.77,%,ddr0_control/nb1_ctrl,Oct 30 00:37:46 2026,impl_1_kernel_util_routed.rpt,ddr0 control,% of the user budget
+link,original_hbm0_relink,256,1,1,1024,1024,bram_pct,13.17,%,ddr0_control/nb1_ctrl,Oct 30 00:37:46 2026,impl_1_kernel_util_routed.rpt,ddr0 control,% of the user budget
+link,original_hbm0_relink,256,1,1,1024,1024,wns_300mhz,-3.097,ns,ddr0_control/nb1_ctrl,Oct 30 00:37:38 2026,impl_1_hw_bb_locked_timing_summary_routed.rpt,ddr0 control,slack against the platform's 300 MHz kernel clock
+power,original,256,1,1,1024,1024,power,10.102,W,power/power_ddr4_nb1.rpt,Jun 25 19:22:06 2026,power_ddr4_nb1.rpt,energy,"report_power, vector-less"
+power,original,256,1,1,1024,1024,hbm_power_pct,12.44,%,power/power_ddr4_nb1.rpt,Jun 25 19:22:06 2026,power_ddr4_nb1.rpt,energy,HBM component / total on-chip power
+power,original,256,1,1,1024,1024,gcups_per_w,3.9406,GCUPS/W,power/power_ddr4_nb1.rpt,Jun 25 19:22:06 2026,power_ddr4_nb1.rpt,energy,derived: GCUPS_peak / power
+power,original,256,2,1,1024,1024,power,13.209,W,power/power_ddr4_nb2.rpt,Jun 25 19:23:36 2026,power_ddr4_nb2.rpt,energy,"report_power, vector-less"
+power,original,256,2,1,1024,1024,hbm_power_pct,9.52,%,power/power_ddr4_nb2.rpt,Jun 25 19:23:36 2026,power_ddr4_nb2.rpt,energy,HBM component / total on-chip power
+power,original,256,2,1,1024,1024,gcups_per_w,2.6164,GCUPS/W,power/power_ddr4_nb2.rpt,Jun 25 19:23:36 2026,power_ddr4_nb2.rpt,energy,derived: GCUPS_peak / power
+power,original,256,4,1,1024,1024,power,18.539,W,power/power_ddr4_nb4.rpt,Jun 25 19:25:45 2026,power_ddr4_nb4.rpt,energy,"report_power, vector-less"
+power,original,256,4,1,1024,1024,hbm_power_pct,6.78,%,power/power_ddr4_nb4.rpt,Jun 25 19:25:45 2026,power_ddr4_nb4.rpt,energy,HBM component / total on-chip power
+power,original,256,4,1,1024,1024,gcups_per_w,1.6405,GCUPS/W,power/power_ddr4_nb4.rpt,Jun 25 19:25:45 2026,power_ddr4_nb4.rpt,energy,derived: GCUPS_peak / power
+power,hbm,256,8,1,1024,1024,power,13.156,W,power/power_hbm_nb8.rpt,Jun 25 19:27:09 2026,power_hbm_nb8.rpt,energy,"report_power, vector-less"
+power,hbm,256,8,1,1024,1024,hbm_power_pct,27.40,%,power/power_hbm_nb8.rpt,Jun 25 19:27:09 2026,power_hbm_nb8.rpt,energy,HBM component / total on-chip power
+power,hbm,256,8,1,1024,1024,gcups_per_w,3.0142,GCUPS/W,power/power_hbm_nb8.rpt,Jun 25 19:27:09 2026,power_hbm_nb8.rpt,energy,derived: GCUPS_peak / power
+power,hbm,256,16,1,1024,1024,power,13.030,W,power/power_hbm_nb16.rpt,Jun 25 19:28:39 2026,power_hbm_nb16.rpt,table2; energy,"report_power, vector-less"
+power,hbm,256,16,1,1024,1024,hbm_power_pct,27.67,%,power/power_hbm_nb16.rpt,Jun 25 19:28:39 2026,power_hbm_nb16.rpt,table2; energy,HBM component / total on-chip power
+power,hbm,256,16,1,1024,1024,gcups_per_w,3.0944,GCUPS/W,power/power_hbm_nb16.rpt,Jun 25 19:28:39 2026,power_hbm_nb16.rpt,table2; energy,derived: GCUPS_peak / power
+power,hbm,256,32,1,1024,1024,power,13.680,W,power/power_hbm_nb32.rpt,Jun 25 19:30:17 2026,power_hbm_nb32.rpt,energy,"report_power, vector-less"
+power,hbm,256,32,1,1024,1024,hbm_power_pct,26.35,%,power/power_hbm_nb32.rpt,Jun 25 19:30:17 2026,power_hbm_nb32.rpt,energy,HBM component / total on-chip power
+power,hbm,256,32,1,1024,1024,gcups_per_w,2.7640,GCUPS/W,power/power_hbm_nb32.rpt,Jun 25 19:30:17 2026,power_hbm_nb32.rpt,energy,derived: GCUPS_peak / power
+power,hbm,256,16,1,2048,2048,power,14.113,W,power/power_hbm_maxq2048.rpt,Jun 25 19:31:51 2026,power_hbm_maxq2048.rpt,energy,"report_power, vector-less"
+power,hbm,256,16,1,2048,2048,hbm_power_pct,25.54,%,power/power_hbm_maxq2048.rpt,Jun 25 19:31:51 2026,power_hbm_maxq2048.rpt,energy,HBM component / total on-chip power
+power,hbm,256,16,1,2048,2048,gcups_per_w,1.5473,GCUPS/W,power/power_hbm_maxq2048.rpt,Jun 25 19:31:51 2026,power_hbm_maxq2048.rpt,energy,derived: GCUPS_peak / power
+power,hbm,256,16,4,1024,1024,power,35.194,W,power/power_hbm_cu4.rpt,Jun 25 19:35:01 2026,power_hbm_cu4.rpt,table2; energy,"report_power, vector-less"
+power,hbm,256,16,4,1024,1024,hbm_power_pct,40.50,%,power/power_hbm_cu4.rpt,Jun 25 19:35:01 2026,power_hbm_cu4.rpt,table2; energy,HBM component / total on-chip power
+power,hbm,256,16,4,1024,1024,gcups_per_w,3.6923,GCUPS/W,power/power_hbm_cu4.rpt,Jun 25 19:35:01 2026,power_hbm_cu4.rpt,table2; energy,derived: GCUPS_peak / power
+cosim,original,256,1,1,1024,1024,cycles,28722,cycles,cosim_pe256_nb1_original,,cosim.rpt,cosim,Verilog Pass; run cosim_pe256_nb1_original
+cosim,original,256,16,1,1024,1024,cycles,311456,cycles,cosim_pe256_nb16_original,,cosim.rpt,cosim,Verilog Pass; run cosim_pe256_nb16_original (16 replicated blocks)
+cosim,original,32,1,1,256,256,cycles,8217,cycles,cosim_pe32_nb1_original,,cosim.rpt,cosim,Verilog Pass; run cosim_pe32_nb1_original; reference report produced with #pragma HLS UNROLL on the copy loops (not in these sources; no effect with N_B=1)
+cosim,original,32,16,1,256,256,cycles,79291,cycles,cosim_pe32_nb16_original,,cosim.rpt,cosim,Verilog Pass; reference report from a run on xcvu9p at 4 ns; run cosim_pe32_nb16_original (xcvu47p at 6.35 ns) gave the same cycle count
+cosim,hbm,32,1,1,256,256,cycles,4291,cycles,cosim_pe32_nb1_hbm,,cosim.rpt,cosim,Verilog Pass; run cosim_pe32_nb1_hbm
+cosim,hbm,32,16,1,256,256,cycles,65697,cycles,cosim_pe32_nb16_hbm,,cosim.rpt,cosim,Verilog Pass; run cosim_pe32_nb16_hbm
+synth,original,32,4,1,256,256,ramb18,152,RAMB18,synth_pe32_nb4_original,,csynth.rpt,partition,run synth_pe32_nb4_original; reference report produced with #pragma HLS UNROLL on the copy loops; re-run with these sources on 2026-12-01 gave the same RAMB18 count
+synth,control,32,4,1,256,256,ramb18,41,RAMB18,synth_pe32_nb4_control,,csynth.rpt,partition,run synth_pe32_nb4_control; reference report produced with #pragma HLS UNROLL on the copy loops; re-run with these sources on 2026-12-01 gave the same RAMB18 count

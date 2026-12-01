@@ -19,6 +19,7 @@ set(EXECUTABLE_TARGETS
     test_csim_global_linear
     test_csim_banding_global_linear
     test_csim_global_affine
+    test_csim_global_affine_1024
     test_csim_local_linear
     test_csim_local_linear_notb
     test_csim_local_affine 
@@ -81,6 +82,11 @@ add_executable(test_csim_local_linear
 
 add_executable(test_csim_global_affine
     "testbench/test_csim_global_affine.cpp"
+    "kernels/global_affine/kernel_global_affine.cpp"
+    ${COMMON_SRCS})
+# DP-HLS-F2: Global Affine with MAX_Q = MAX_R = 1024 and N_PE = 256 (UCC 2026 paper)
+add_executable(test_csim_global_affine_1024
+    "testbench/test_csim_global_affine_1024.cpp"
     "kernels/global_affine/kernel_global_affine.cpp"
     ${COMMON_SRCS})
 
@@ -170,6 +176,7 @@ add_executable(test_csim_protein_local_affine
 
 
 target_include_directories(test_csim_global_affine PRIVATE "./kernels/global_affine")
+target_include_directories(test_csim_global_affine_1024 PRIVATE "./kernels/global_affine_1024")
 target_include_directories(test_csim_global_linear PRIVATE "./kernels/global_linear")
 target_include_directories(test_csim_banding_global_linear PRIVATE "./kernels/banding_global_linear")
 target_include_directories(test_csim_local_linear PRIVATE "./kernels/local_linear")
@@ -196,7 +203,10 @@ target_include_directories(test_csim_protein_local_affine PRIVATE "./kernels/pro
 
 # >>> Add CMake Compile Vitis header and library path >>>
 # set(HLS_HOME "/opt/Xilinx/Vitis_HLS/2021.2/")  # Default HLS_HOME if using FPGA Developer AMI
-set(HLS_HOME "/home/ubuntu/ebs/Xilinx/Vitis_HLS/2021.2")
+# DP-HLS-F2: Vitis 2025.2 on the AWS F2 developer AMI (override with -DHLS_HOME=...)
+if(NOT DEFINED HLS_HOME)
+    set(HLS_HOME "/opt/Xilinx/2025.2/Vitis")
+endif()
 
 include_directories(${EXECUTABLE_TARGETS} PUBLIC "${HLS_HOME}/include")
 include_directories(${EXECUTABLE_TARGETS} PUBLIC "./include")
@@ -206,6 +216,9 @@ include_directories(${EXECUTABLE_TARGETS} PUBLIC "./common/includes")
 link_directories(${EXECUTABLE_TARGETS} PUBLIC "${HLS_HOME}/lib")
 link_directories(${EXECUTABLE_TARGETS} PUBLIC "/usr/lib64")
 link_directories(${EXECUTABLE_TARGETS} PUBLIC "/usr/lib/x86_64-linux-gnu" "/usr/lib32" "/usr/libx32")
+# DP-HLS-F2: XRT libraries and the libasan shipped with Vitis 2025.2 (Rocky Linux 8)
+link_directories(${EXECUTABLE_TARGETS} PUBLIC "/opt/xilinx/xrt/lib64")
+link_directories(${EXECUTABLE_TARGETS} PUBLIC "${HLS_HOME}/../tps/lnx64/gcc-8.3.0/lib")
 
 link_libraries(${EXECUTABLE_TARGETS} PUBLIC xrt_coreutil)
 

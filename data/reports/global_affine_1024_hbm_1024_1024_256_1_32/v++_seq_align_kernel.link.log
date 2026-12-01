@@ -1,0 +1,322 @@
+INFO: [v++ 60-1306] Additional information associated with this v++ link can be found at:
+	Reports: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/report/link
+	Log files: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/logs/link
+INFO: [v++ 60-1548] Creating build summary session with primary output /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.xclbin.link_summary, at Wed Jun 24 23:12:45 2026
+INFO: [v++ 60-1315] Creating rulecheck session with output '/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/report/link/v++_link_seq_align_kernel.link_guidance.html', at Wed Jun 24 23:12:45 2026
+INFO: [v++ 60-895]   Target platform: /opt/Xilinx/2025.2/Vitis/platforms/xilinx_aws-vu47p-f2_202420_2.xpfm
+INFO: [v++ 60-1578]   This platform contains Xilinx Shell Archive '/opt/Xilinx/2025.2/Vitis/platforms/hw/hw.xsa'
+INFO: [v++ 74-78] Compiler Version string: 2025.2
+INFO: [v++ 60-629] Linking for hardware target
+INFO: [v++ 60-423]   Target device: xilinx_aws-vu47p-f2_202420_2
+INFO: [v++ 82-31] Launching aie baremetal script for: link
+WARNING: [v++ 82-11894] The baremetal_metadata.cpp file was not created successfully.
+INFO: [v++ 60-1332] Run 'run_link' status: Not started
+INFO: [v++ 60-1443] [23:12:46] Run run_link: Step system_link: Started
+INFO: [v++ 60-1453] Command Line: system_link --xo /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.xo -keep --config /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/syslinkConfig.ini --xpfm /opt/Xilinx/2025.2/Vitis/platforms/xilinx_aws-vu47p-f2_202420_2.xpfm --target hw --output_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int --temp_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link
+INFO: [v++ 60-1454] Run Directory: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link
+INFO: [SYSTEM_LINK 82-70] Extracting xo v3 file /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.xo
+INFO: [SYSTEM_LINK 82-53] Creating IP database /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/_sysl/.cdb/xd_ip_db.xml
+INFO: [SYSTEM_LINK 82-38] [23:12:47] build_xd_ip_db started: /opt/Xilinx/2025.2/Vitis/bin/build_xd_ip_db -ip_search 0  -sds-pf /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/hw.hpfm -clkid 0 -ip /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/iprepo/xilinx_com_hls_seq_align_multiple_static_1_0,seq_align_multiple_static -o /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/_sysl/.cdb/xd_ip_db.xml
+INFO: [SYSTEM_LINK 82-37] [23:12:47] build_xd_ip_db finished successfully
+Time (s): cpu = 00:00:00.08 ; elapsed = 00:00:00.12 . Memory (MB): peak = 749.574 ; gain = 0.000 ; free physical = 57347 ; free virtual = 72126
+INFO: [SYSTEM_LINK 82-51] Create system connectivity graph
+INFO: [SYSTEM_LINK 82-102] Applying explicit connections to the system connectivity graph: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/cfgraph/cfgen_cfgraph.xml
+INFO: [SYSTEM_LINK 82-38] [23:12:47] cfgen started: /opt/Xilinx/2025.2/Vitis/bin/cfgen  -nk seq_align_multiple_static:1 -sp seq_align_multiple_static_1.querys:HBM[0] -sp seq_align_multiple_static_1.references:HBM[1] -sp seq_align_multiple_static_1.tb_streams:HBM[2:5] -dpa_mem_offload false -dpa_aie_mem_offload false -dmclkid 0 -r /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/_sysl/.cdb/xd_ip_db.xml -o /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/cfgraph/cfgen_cfgraph.xml
+INFO: [CFGEN 83-0] Kernel Specs: 
+INFO: [CFGEN 83-0]   kernel: seq_align_multiple_static, num: 1  {seq_align_multiple_static_1}
+INFO: [CFGEN 83-0] Port Specs: 
+INFO: [CFGEN 83-0]   kernel: seq_align_multiple_static_1, k_port: querys, sptag: HBM[0]
+INFO: [CFGEN 83-0]   kernel: seq_align_multiple_static_1, k_port: references, sptag: HBM[1]
+INFO: [CFGEN 83-0]   kernel: seq_align_multiple_static_1, k_port: tb_streams, sptag: HBM[2:5]
+INFO: [CFGEN 83-2226] Inferring mapping for argument seq_align_multiple_static_1.query_lengths to HBM[0]
+INFO: [CFGEN 83-2226] Inferring mapping for argument seq_align_multiple_static_1.reference_lengths to HBM[0]
+INFO: [CFGEN 83-2226] Inferring mapping for argument seq_align_multiple_static_1.penalties to HBM[0]
+INFO: [CFGEN 83-2226] Inferring mapping for argument seq_align_multiple_static_1.tb_is to HBM[0]
+INFO: [CFGEN 83-2226] Inferring mapping for argument seq_align_multiple_static_1.tb_js to HBM[0]
+INFO: [SYSTEM_LINK 82-37] [23:12:48] cfgen finished successfully
+Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 749.574 ; gain = 0.000 ; free physical = 57346 ; free virtual = 72127
+INFO: [SYSTEM_LINK 82-52] Create top-level block diagram
+INFO: [SYSTEM_LINK 82-38] [23:12:48] cf2bd started: /opt/Xilinx/2025.2/Vitis/bin/cf2bd  --linux --trace_buffer 1024 --input_file /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/cfgraph/cfgen_cfgraph.xml --ip_db /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/_sysl/.cdb/xd_ip_db.xml --cf_name dr --working_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/_sysl/.xsd --temp_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link --output_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int --target_bd cl.bd
+INFO: [CF2BD 82-31] Launching cf2xd: cf2xd -linux -trace-buffer 1024 -i /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/cfgraph/cfgen_cfgraph.xml -r /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/_sysl/.cdb/xd_ip_db.xml -o dr.xml
+INFO: [CF2BD 82-28] cf2xd finished successfully
+INFO: [CF2BD 82-31] Launching cf_xsd: cf_xsd -disable-address-gen -bd cl.bd -dn dr -dp /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/sys_link/_sysl/.xsd
+INFO: [CF2BD 82-28] cf_xsd finished successfully
+INFO: [SYSTEM_LINK 82-37] [23:12:49] cf2bd finished successfully
+Time (s): cpu = 00:00:00.84 ; elapsed = 00:00:00.9 . Memory (MB): peak = 749.574 ; gain = 0.000 ; free physical = 57342 ; free virtual = 72124
+INFO: [v++ 60-1441] [23:12:49] Run run_link: Step system_link: Completed
+Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 779.707 ; gain = 0.000 ; free physical = 57482 ; free virtual = 72264
+INFO: [v++ 60-1443] [23:12:49] Run run_link: Step cf2sw: Started
+INFO: [v++ 60-1453] Command Line: cf2sw -sdsl /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/sdsl.dat -rtd /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/cf2sw.rtd -nofilter /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/cf2sw_full.rtd -xclbin /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/xclbin_orig.xml -o /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/xclbin_orig.1.xml
+INFO: [v++ 60-1454] Run Directory: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link
+INFO: [v++ 60-1441] [23:12:50] Run run_link: Step cf2sw: Completed
+Time (s): cpu = 00:00:00.95 ; elapsed = 00:00:00.99 . Memory (MB): peak = 779.707 ; gain = 0.000 ; free physical = 57481 ; free virtual = 72266
+INFO: [v++ 60-1443] [23:12:50] Run run_link: Step rtd2_system_diagram: Started
+INFO: [v++ 60-1453] Command Line: rtd2SystemDiagram
+INFO: [v++ 60-1454] Run Directory: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link
+INFO: [v++ 60-1441] [23:12:51] Run run_link: Step rtd2_system_diagram: Completed
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.21 . Memory (MB): peak = 779.707 ; gain = 0.000 ; free physical = 57455 ; free virtual = 72240
+INFO: [v++ 60-1443] [23:12:51] Run run_link: Step vpl: Started
+INFO: [v++ 60-1453] Command Line: vpl -t hw -f xilinx_aws-vu47p-f2_202420_2 -s --remote_ip_cache /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/.ipcache --output_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int --log_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/logs/link --report_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/report/link --config /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/vplConfig.ini -k /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/kernel_info.dat --webtalk_flag Vitis --temp_dir /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link --no-info --iprepo /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/xo/ip_repo/xilinx_com_hls_seq_align_multiple_static_1_0 --messageDb /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link/vpl.pb /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/dr.bd.tcl
+INFO: [v++ 60-1454] Run Directory: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link
+
+****** vpl v2025.2 (64-bit)
+  **** SW Build 6295257 on 2025-11-13-01:29:13
+  **** Start of session at: Wed Jun 24 23:12:51 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+INFO: [VPL 60-839] Read in kernel information from file '/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/kernel_info.dat'.
+INFO: [VPL 74-78] Compiler Version string: 2025.2
+INFO: [VPL 60-423]   Target device: xilinx_aws-vu47p-f2_202420_2
+INFO: [VPL 60-1032] Extracting hardware platform to /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/vivado/vpl/.local/hw_platform
+[23:12:54] Run vpl: Step create_project: Started
+Creating Vivado project.
+[23:12:55] Run vpl: Step create_project: Completed
+[23:12:55] Run vpl: Step create_bd: Started
+[23:13:01] Run vpl: Step create_bd: Completed
+[23:13:01] Run vpl: Step update_bd: Started
+[23:13:01] Run vpl: Step update_bd: Completed
+[23:13:01] Run vpl: Step generate_target: Started
+[23:13:42] Run vpl: Step generate_target: Completed
+[23:13:42] Run vpl: Step config_hw_runs: Started
+[23:13:45] Run vpl: Step config_hw_runs: Completed
+[23:13:45] Run vpl: Step synth: Started
+[23:14:15] Block-level synthesis in progress, 0 of 60 jobs complete, 4 jobs running.
+[23:14:45] Block-level synthesis in progress, 3 of 60 jobs complete, 4 jobs running.
+[23:15:15] Block-level synthesis in progress, 6 of 60 jobs complete, 4 jobs running.
+[23:15:45] Block-level synthesis in progress, 12 of 60 jobs complete, 4 jobs running.
+[23:16:15] Block-level synthesis in progress, 15 of 60 jobs complete, 4 jobs running.
+[23:16:45] Block-level synthesis in progress, 18 of 60 jobs complete, 4 jobs running.
+[23:17:16] Block-level synthesis in progress, 21 of 60 jobs complete, 4 jobs running.
+[23:17:46] Block-level synthesis in progress, 24 of 60 jobs complete, 4 jobs running.
+[23:18:16] Block-level synthesis in progress, 26 of 60 jobs complete, 4 jobs running.
+[23:18:46] Block-level synthesis in progress, 29 of 60 jobs complete, 4 jobs running.
+[23:19:16] Block-level synthesis in progress, 32 of 60 jobs complete, 4 jobs running.
+[23:19:46] Block-level synthesis in progress, 34 of 60 jobs complete, 4 jobs running.
+[23:20:16] Block-level synthesis in progress, 36 of 60 jobs complete, 4 jobs running.
+[23:20:46] Block-level synthesis in progress, 38 of 60 jobs complete, 4 jobs running.
+[23:21:16] Block-level synthesis in progress, 41 of 60 jobs complete, 4 jobs running.
+[23:21:46] Block-level synthesis in progress, 45 of 60 jobs complete, 4 jobs running.
+[23:22:16] Block-level synthesis in progress, 48 of 60 jobs complete, 3 jobs running.
+[23:22:46] Block-level synthesis in progress, 53 of 60 jobs complete, 4 jobs running.
+[23:23:16] Block-level synthesis in progress, 57 of 60 jobs complete, 3 jobs running.
+[23:23:46] Block-level synthesis in progress, 58 of 60 jobs complete, 2 jobs running.
+[23:24:17] Block-level synthesis in progress, 58 of 60 jobs complete, 2 jobs running.
+[23:24:47] Block-level synthesis in progress, 59 of 60 jobs complete, 1 job running.
+[23:25:17] Top-level synthesis in progress.
+[23:25:47] Top-level synthesis in progress.
+[23:25:48] Run vpl: Step synth: Completed
+[23:25:48] Run vpl: Step impl: Started
+[23:30:50] Finished 2nd of 6 tasks (FPGA linking synthesized kernels to platform). Elapsed time: 00h 17m 58s 
+
+[23:30:50] Starting logic optimization..
+[23:30:50] Phase 1 Initialization
+[23:30:50] Phase 1.1 Core Generation And Design Setup
+[23:30:50] Phase 1.2 Setup Constraints And Sort Netlist
+[23:30:50] Phase 2 Timer Update And Timing Data Collection
+[23:30:50] Phase 2.1 Detect if minReqCache needed
+[23:30:50] Phase 2.2 Timer Update
+[23:30:50] Phase 2.3 Timing Data Collection
+[23:30:50] Phase 3 Retarget
+[23:30:50] Phase 4 Constant propagation
+[23:30:50] Phase 5 Sweep
+[23:31:20] Phase 6 BUFG optimization
+[23:31:20] Phase 7 Shift Register Optimization
+[23:31:20] Phase 8 Post Processing Netlist
+[23:31:20] Phase 9 Finalization
+[23:31:20] Phase 9.1 Finalizing Design Cores and Updating Shapes
+[23:31:20] Phase 9.2 Verifying Netlist Connectivity
+[23:32:21] Finished 3rd of 6 tasks (FPGA logic optimization). Elapsed time: 00h 01m 30s 
+
+[23:32:21] Starting logic placement..
+[23:32:21] Phase 1 Placer Initialization
+[23:32:21] Phase 1.1 Placer Initialization Netlist Sorting
+[23:34:51] Phase 1.2 IO Placement/ Clock Placement/ Build Placer Device
+[23:34:51] Phase 1.3 Build Placer Netlist Model
+[23:35:21] Phase 1.4 Constrain Clocks/Macros
+[23:35:21] Phase 2 Global Placement
+[23:35:21] Phase 2.1 Floorplanning
+[23:35:51] Phase 2.1.1 Partition Driven Placement
+[23:35:51] Phase 2.1.1.1 PBP: Partition Driven Placement
+[23:36:22] Phase 2.1.1.2 PBP: Clock Region Placement
+[23:36:52] Phase 2.1.1.3 PBP: Compute Congestion
+[23:36:52] Phase 2.1.1.4 PBP: UpdateTiming
+[23:36:52] Phase 2.1.1.5 PBP: Add part constraints
+[23:36:52] Phase 2.2 Physical Synthesis After Floorplan
+[23:36:52] Phase 2.3 Update Timing before SLR Path Opt
+[23:36:52] Phase 2.4 Post-Processing in Floorplanning
+[23:36:52] Phase 2.5 Global Place Phase1
+[23:40:53] Phase 2.6 Global Place Phase2
+[23:40:53] Phase 2.6.1 UpdateTiming Before Physical Synthesis
+[23:40:53] Phase 2.6.2 Physical Synthesis In Placer
+[23:41:53] Phase 3 Detail Placement
+[23:41:53] Phase 3.1 Commit Multi Column Macros
+[23:41:53] Phase 3.2 Commit Most Macros & LUTRAMs
+[23:42:54] Phase 3.3 Small Shape DP
+[23:42:54] Phase 3.3.1 Small Shape Clustering
+[23:42:54] Phase 3.3.2 Slice Area Swap
+[23:42:54] Phase 3.3.2.1 Slice Area Swap Initial
+[23:42:54] Phase 3.4 Re-assign LUT pins
+[23:43:24] Phase 3.5 Pipeline Register Optimization
+[23:43:24] Phase 3.6 Fast Optimization
+[23:43:54] Phase 4 Post Placement Optimization and Clean-Up
+[23:43:54] Phase 4.1 Post Commit Optimization
+[23:44:24] Phase 4.1.1 Post Placement Optimization
+[23:44:24] Phase 4.1.1.1 BUFG Insertion
+[23:44:24] Phase 1 Physical Synthesis Initialization
+[23:44:24] Phase 4.1.1.2 BUFG Replication
+[23:44:24] Phase 4.1.1.3 Post Placement Timing Optimization
+[23:46:25] Phase 4.1.1.4 Replication
+[23:46:55] Phase 4.2 Post Placement Cleanup
+[23:46:55] Phase 4.3 Placer Reporting
+[23:46:55] Phase 4.3.1 Print Estimated Congestion
+[23:46:55] Phase 4.4 Final Placement Cleanup
+[23:53:57] Finished 4th of 6 tasks (FPGA logic placement). Elapsed time: 00h 21m 36s 
+
+[23:53:57] Starting logic routing..
+[23:53:57] Phase 1 Build RT Design
+[23:53:57] Phase 2 Router Initialization
+[23:53:57] Phase 2.1 Fix Topology Constraints
+[23:53:57] Phase 2.2 Pre Route Cleanup
+[23:54:27] Phase 2.3 Global Clock Net Routing
+[23:54:27] Phase 2.4 Update Timing
+[23:54:58] Phase 2.5 Update Timing for Bus Skew
+[23:54:58] Phase 2.5.1 Update Timing
+[23:54:58] Phase 2.6 Soft Constraint Pins - Fast Budgeting
+[23:54:58] Phase 3 Global Routing
+[23:54:58] Phase 4 Initial Routing
+[23:54:58] Phase 4.1 Initial Net Routing Pass
+[23:55:28] Phase 5 Rip-up And Reroute
+[23:55:28] Phase 5.1 Global Iteration 0
+[23:59:59] Phase 5.2 Global Iteration 1
+[00:00:30] Phase 5.3 Global Iteration 2
+[00:01:30] Phase 5.4 Global Iteration 3
+[00:02:30] Phase 5.5 Global Iteration 4
+[00:03:00] Phase 5.6 Global Iteration 5
+[00:03:31] Phase 5.7 Global Iteration 6
+[00:05:01] Phase 6 Delay and Skew Optimization
+[00:05:01] Phase 6.1 Delay CleanUp
+[00:05:01] Phase 6.2 Clock Skew Optimization
+[00:05:01] Phase 7 Post Hold Fix
+[00:05:01] Phase 7.1 Hold Fix Iter
+[00:05:01] Phase 7.1.1 Lut RouteThru Assignment for hold
+[00:05:31] Phase 7.2 Additional Hold Fix
+[00:05:31] Phase 7.3 Non Free Resource Hold Fix Iter
+[00:05:31] Phase 8 Leaf Clock Prog Delay Opt
+[00:05:31] Phase 8.1 Optimize Skews
+[00:05:31] Phase 8.1.1 Leaf ClockOpt Init
+[00:06:32] Phase 8.2 Post SkewOpt Delay Cleanup
+[00:06:32] Phase 8.2.1 Delay CleanUp
+[00:07:02] Phase 8.3 Post SkewOpt Hold Fix
+[00:07:02] Phase 8.3.1 Hold Fix Iter
+[00:07:02] Phase 8.3.1.1 Lut RouteThru Assignment for hold
+[00:07:02] Phase 8.3.2 Additional Hold Fix
+[00:07:32] Phase 8.3.3 Global Iteration for Hold
+[00:07:32] Phase 9 Route finalize
+[00:07:32] Phase 10 Verifying routed nets
+[00:07:32] Phase 11 Depositing Routes
+[00:08:03] Phase 12 Resolve XTalk
+[00:08:03] Phase 13 Post Process Routing
+[00:08:03] Phase 14 Post Router Timing
+[00:08:03] Phase 15 Physical Synthesis in Router
+[00:08:03] Phase 15.1 Physical Synthesis Initialization
+[00:08:33] Phase 15.2 Critical Path Optimization
+[00:09:03] Phase 16 Post-Route Event Processing
+[00:09:03] Finished 5th of 6 tasks (FPGA routing). Elapsed time: 00h 15m 05s 
+
+[00:09:03] Starting bitstream generation..
+Starting optional post-route physical design optimization.
+[00:12:04] Phase 1 Physical Synthesis Initialization
+[00:12:34] Phase 2 Critical Path Optimization
+Check VPL, containing 12 checks, has run: 0 errors, 1 warning violation, 2 advisory violations
+ADVISORY: [AUTO-FREQ-SCALING-08] For clock clk_out1_clk_mmcm_hbm, the auto scaled frequency 460.6 MHz exceeds the original specified frequency. The compiler will select the original specified frequency of 450.0 MHz.
+ADVISORY: [AUTO-FREQ-SCALING-08] For clock clk_main_a0, the auto scaled frequency 256.7 MHz exceeds the original specified frequency. The compiler will select the original specified frequency of 250.0 MHz.
+WARNING: [AUTO-FREQ-SCALING-04] One or more timing paths failed timing requirements. The kernel clock aws_host/clk_extra_c0_out has an original frequency equal to 300.000000 MHz. The frequency has been automatically changed to 147.7 MHz to enable proper functionality. The clock Id is 0.
+[00:13:25] Run vpl: Step impl: Completed
+Finished optional post-route physical design optimization.
+[00:13:26] Run vpl: FINISHED. Run Status: impl Complete!
+INFO: [v++ 60-1441] [00:13:26] Run run_link: Step vpl: Completed
+Time (s): cpu = 00:43:51 ; elapsed = 01:00:35 . Memory (MB): peak = 779.707 ; gain = 0.000 ; free physical = 54519 ; free virtual = 72165
+INFO: [v++ 60-1443] [00:13:26] Run run_link: Step rtdgen: Started
+INFO: [v++ 60-1453] Command Line: rtdgen
+INFO: [v++ 60-1454] Run Directory: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link
+INFO: [v++ 60-991] clock name 'aws_host/clk_extra_b0_out' (clock ID '1') is being mapped to clock name 'KERNEL_CLK' in the xclbin
+INFO: [v++ 60-991] clock name 'aws_host/clk_extra_c0_out' (clock ID '0') is being mapped to clock name 'DATA_CLK' in the xclbin
+INFO: [v++ 60-991] clock name 'clk_main_a0' (clock ID '') is being mapped to clock name 'clk_main_a0' in the xclbin
+INFO: [v++ 60-991] clock name 'clk_out1_clk_mmcm_hbm' (clock ID '') is being mapped to clock name 'clk_out1_clk_mmcm_hbm' in the xclbin
+INFO: [v++ 60-1230] The compiler selected the following frequencies for the runtime controllable kernel clock(s) and scalable system clock(s): System (SYSTEM) clock: clk_main_a0 = 250, System (SYSTEM) clock: clk_out1_clk_mmcm_hbm = 450, Kernel (KERNEL) clock: aws_host/clk_extra_b0_out = 450, Kernel (DATA) clock: aws_host/clk_extra_c0_out = 147
+INFO: [v++ 60-1453] Command Line: cf2sw -a /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/address_map.xml -sdsl /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/sdsl.dat -xclbin /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/xclbin_orig.xml -rtd /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link.rtd -o /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link.xml
+INFO: [v++ 60-1652] Cf2sw returned exit code: 0
+INFO: [v++ 60-1441] [00:13:27] Run run_link: Step rtdgen: Completed
+Time (s): cpu = 00:00:00.89 ; elapsed = 00:00:00.95 . Memory (MB): peak = 779.707 ; gain = 0.000 ; free physical = 54520 ; free virtual = 72166
+INFO: [v++ 60-1443] [00:13:27] Run run_link: Step xclbinutil: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --add-section BITSTREAM:RAW:/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/routed.dcp --force --target hw --key-value SYS:dfx_enable:true --add-section :JSON:/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link.rtd --append-section :JSON:/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/appendSection.rtd --add-section CLOCK_FREQ_TOPOLOGY:JSON:/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link_xml.rtd --add-section BUILD_METADATA:JSON:/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link_build.rtd --add-section EMBEDDED_METADATA:RAW:/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link.xml --add-section SYSTEM_METADATA:RAW:/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/systemDiagramModelSlrBaseAddress.json --key-value SYS:PlatformVBNV:xilinx_aws-vu47p-f2_xdma-shell-v03072517_202420_1 --output /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/./build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link
+XRT Build Version: 2.20.0 (HEAD)
+       Build Date: 2026-04-09 06:31:36
+          Hash ID: 74dec3c9c4f6dd9bfb62ae11e71ec96bcc4859eb
+Creating a default 'in-memory' xclbin image.
+
+Section: 'BITSTREAM'(0) was successfully added.
+Size   : 112555990 bytes
+Format : RAW
+File   : '/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/routed.dcp'
+
+Section: 'MEM_TOPOLOGY'(6) was successfully added.
+Format : JSON
+File   : 'mem_topology'
+
+Section: 'IP_LAYOUT'(8) was successfully added.
+Format : JSON
+File   : 'ip_layout'
+
+Section: 'CONNECTIVITY'(7) was successfully added.
+Format : JSON
+File   : 'connectivity'
+
+Section: 'CLOCK_FREQ_TOPOLOGY'(11) was successfully added.
+Size   : 546 bytes
+Format : JSON
+File   : '/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link_xml.rtd'
+
+Section: 'BUILD_METADATA'(14) was successfully added.
+Size   : 3769 bytes
+Format : JSON
+File   : '/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link_build.rtd'
+
+Section: 'EMBEDDED_METADATA'(2) was successfully added.
+Size   : 418313 bytes
+Format : RAW
+File   : '/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/seq_align_kernel.link.xml'
+
+Section: 'SYSTEM_METADATA'(22) was successfully added.
+Size   : 29704 bytes
+Format : RAW
+File   : '/home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/int/systemDiagramModelSlrBaseAddress.json'
+
+Section: 'PARTITION_METADATA'(20) was successfully appended to.
+Format : JSON
+File   : 'partition_metadata'
+Successfully wrote (113030541 bytes) to the output file: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/./build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.xclbin
+Leaving xclbinutil.
+INFO: [v++ 60-1441] [00:13:27] Run run_link: Step xclbinutil: Completed
+Time (s): cpu = 00:00:00.02 ; elapsed = 00:00:00.07 . Memory (MB): peak = 779.707 ; gain = 0.000 ; free physical = 54410 ; free virtual = 72167
+INFO: [v++ 60-1443] [00:13:27] Run run_link: Step xclbinutilinfo: Started
+INFO: [v++ 60-1453] Command Line: xclbinutil --quiet --force --info /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/./build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.xclbin.info --input /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/./build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.xclbin
+INFO: [v++ 60-1454] Run Directory: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/link/run_link
+INFO: [v++ 60-1441] [00:13:27] Run run_link: Step xclbinutilinfo: Completed
+Time (s): cpu = 00:00:00.45 ; elapsed = 00:00:00.49 . Memory (MB): peak = 779.707 ; gain = 0.000 ; free physical = 54410 ; free virtual = 72166
+INFO: [v++ 60-244] Generating system estimate report...
+INFO: [v++ 60-1092] Generated system estimate report: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/report/link/system_estimate_seq_align_kernel.link.xtxt
+INFO: [v++ 60-586] Created /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.ltx
+INFO: [v++ 60-586] Created ./build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.xclbin
+INFO: [v++ 60-1307] Run completed. Additional information can be found in:
+	Guidance: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/report/link/v++_link_seq_align_kernel.link_guidance.html
+	Timing Report: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/report/link/imp/impl_1_hw_bb_locked_timing_summary_routed.rpt
+	Vivado Log: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/logs/link/vivado.log
+	Steps Log File: /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/_x.hw.xilinx_aws-vu47p-f2_202420_2/logs/link/link.steps.log
+
+INFO: [v++ 60-2343] Use the Vitis Unified IDE to visualize and navigate the reports. Run the following command. 
+    vitis -a/ --analyze /home/rocky/demo/global_affine_1024_hbm/output/compile/global_affine_1024_hbm_1024_1024_256_1_32/build_dir.hw.xilinx_aws-vu47p-f2_202420_2/seq_align_kernel.link.xclbin.link_summary 
+INFO: [v++ 60-791] Total elapsed time: 1h 0m 44s
+INFO: [v++ 60-1653] Closing dispatch client.

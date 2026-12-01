@@ -1,0 +1,86 @@
+item,variant,n_pe,n_b,n_k,max_q,max_r,metric,value,unit,note
+table1,original,256,1,1,1024,1024,fmax,155.5,MHz,
+table1,original,256,1,1,1024,1024,gcups_peak,39.81,GCUPS,
+table1,original,256,4,1,1024,1024,fmax,118.8,MHz,
+table1,original,256,4,1,1024,1024,gcups_peak,30.41,GCUPS,
+table1,original,256,8,1,1024,1024,status,fail,,DRC UTLZ-1
+table1,original,256,16,1,1024,1024,status,fail,,DRC UTLZ-1
+table1,original,256,32,1,1024,1024,status,assumed_fail,,not built
+table1,hbm,256,1,1,1024,1024,fmax,155.1,MHz,
+table1,hbm,256,1,1,1024,1024,gcups_peak,39.71,GCUPS,
+table1,hbm,256,4,1,1024,1024,fmax,157.8,MHz,
+table1,hbm,256,4,1,1024,1024,gcups_peak,40.40,GCUPS,
+table1,hbm,256,8,1,1024,1024,fmax,154.9,MHz,
+table1,hbm,256,8,1,1024,1024,gcups_peak,39.65,GCUPS,
+table1,hbm,256,16,1,1024,1024,fmax,157.5,MHz,
+table1,hbm,256,16,1,1024,1024,gcups_peak,40.32,GCUPS,
+table1,hbm,256,32,1,1024,1024,fmax,147.7,MHz,
+table1,hbm,256,32,1,1024,1024,gcups_peak,37.81,GCUPS,
+partition,control,32,4,1,256,256,ramb18,41,RAMB18,"HLS report, top level"
+partition,original,32,4,1,256,256,ramb18,152,RAMB18,"HLS report, top level (4 x 38)"
+table2,hbm,256,16,1,1024,1024,fmax,157.5,MHz,
+table2,hbm,256,16,1,1024,1024,gcups_peak,40.32,GCUPS,
+table2,hbm,256,16,1,1024,1024,lut_pct,6.4,%,
+table2,hbm,256,16,1,1024,1024,bram_pct,14.3,%,
+table2,hbm,256,16,1,1024,1024,power,13.0,W,vector-less
+table2,hbm,256,16,4,1024,1024,fmax,126.9,MHz,
+table2,hbm,256,16,4,1024,1024,gcups_peak,129.9,GCUPS,
+table2,hbm,256,16,4,1024,1024,lut_pct,25.8,%,
+table2,hbm,256,16,4,1024,1024,bram_pct,57.3,%,
+table2,hbm,256,16,4,1024,1024,power,35.2,W,vector-less
+energy,original,256,1,1,1024,1024,gcups_peak,39.81,GCUPS,
+energy,original,256,1,1,1024,1024,power,10.1,W,vector-less
+energy,original,256,1,1,1024,1024,gcups_per_w,3.94,GCUPS/W,
+energy,original,256,1,1,1024,1024,hbm_power_pct,12.4,%,
+energy,original,256,2,1,1024,1024,gcups_peak,34.56,GCUPS,
+energy,original,256,2,1,1024,1024,power,13.2,W,vector-less
+energy,original,256,2,1,1024,1024,gcups_per_w,2.62,GCUPS/W,
+energy,original,256,2,1,1024,1024,hbm_power_pct,9.5,%,
+energy,original,256,4,1,1024,1024,gcups_peak,30.41,GCUPS,
+energy,original,256,4,1,1024,1024,power,18.5,W,vector-less
+energy,original,256,4,1,1024,1024,gcups_per_w,1.64,GCUPS/W,
+energy,original,256,4,1,1024,1024,hbm_power_pct,6.8,%,
+energy,hbm,256,8,1,1024,1024,gcups_peak,39.65,GCUPS,
+energy,hbm,256,8,1,1024,1024,power,13.2,W,vector-less
+energy,hbm,256,8,1,1024,1024,gcups_per_w,3.01,GCUPS/W,
+energy,hbm,256,8,1,1024,1024,hbm_power_pct,27.4,%,
+energy,hbm,256,16,1,1024,1024,gcups_peak,40.32,GCUPS,
+energy,hbm,256,16,1,1024,1024,power,13.0,W,vector-less
+energy,hbm,256,16,1,1024,1024,gcups_per_w,3.09,GCUPS/W,
+energy,hbm,256,16,1,1024,1024,hbm_power_pct,27.7,%,
+energy,hbm,256,32,1,1024,1024,gcups_peak,37.81,GCUPS,
+energy,hbm,256,32,1,1024,1024,power,13.7,W,vector-less
+energy,hbm,256,32,1,1024,1024,gcups_per_w,2.76,GCUPS/W,
+energy,hbm,256,32,1,1024,1024,hbm_power_pct,26.4,%,
+energy,hbm,256,16,1,2048,2048,gcups_peak,21.84,GCUPS,build global_affine_hbm_maxq_2048_2048_256_1_16
+energy,hbm,256,16,1,2048,2048,power,14.1,W,vector-less
+energy,hbm,256,16,1,2048,2048,gcups_per_w,1.55,GCUPS/W,
+energy,hbm,256,16,1,2048,2048,hbm_power_pct,25.5,%,
+energy,hbm,256,16,4,1024,1024,gcups_peak,129.9,GCUPS,
+energy,hbm,256,16,4,1024,1024,power,35.2,W,vector-less
+energy,hbm,256,16,4,1024,1024,gcups_per_w,3.69,GCUPS/W,
+energy,hbm,256,16,4,1024,1024,hbm_power_pct,40.5,%,
+cosim,original,256,1,1,1024,1024,cycles,28722,cycles,
+cosim,original,256,1,1,1024,1024,fmax_used,155.5,MHz,
+cosim,original,256,1,1,1024,1024,gcups_system,5.68,GCUPS,
+cosim,original,256,16,1,1024,1024,cycles,311456,cycles,16 replicated blocks (not implementable)
+cosim,original,256,16,1,1024,1024,fmax_used,157.5,MHz,Fmax of the HBM variant at N_B=16 (Table footnote)
+cosim,original,256,16,1,1024,1024,gcups_system,8.48,GCUPS,
+cosim,original,32,1,1,256,256,cycles,8217,cycles,at 157.5 MHz
+cosim,original,32,16,1,256,256,cycles,79291,cycles,at 157.5 MHz; built before commit 4372399
+cosim,hbm,32,1,1,256,256,cycles,4291,cycles,at 157.5 MHz
+cosim,hbm,32,16,1,256,256,cycles,65697,cycles,at 157.5 MHz
+text,original,256,1,1,1024,1024,bram_pct,13.2,%,Section V-A
+text,original,256,4,1,1024,1024,bram_pct,52.5,%,Section V-A
+text,hbm,256,1,1,1024,1024,bram_pct,14.3,%,flat for all N_B (Section V-A)
+text,hbm,256,4,1,1024,1024,bram_pct,14.3,%,
+text,hbm,256,8,1,1024,1024,bram_pct,14.3,%,
+text,hbm,256,32,1,1024,1024,bram_pct,14.3,%,
+cosim,original,32,1,1,256,256,fmax_used,157.5,MHz,
+cosim,original,32,1,1,256,256,gcups_system,1.26,GCUPS,
+cosim,original,32,16,1,256,256,fmax_used,157.5,MHz,
+cosim,original,32,16,1,256,256,gcups_system,2.08,GCUPS,
+cosim,hbm,32,1,1,256,256,fmax_used,157.5,MHz,
+cosim,hbm,32,1,1,256,256,gcups_system,2.41,GCUPS,
+cosim,hbm,32,16,1,256,256,fmax_used,157.5,MHz,
+cosim,hbm,32,16,1,256,256,gcups_system,2.51,GCUPS,

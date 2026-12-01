@@ -1,0 +1,39 @@
+{
+    "size": {
+        "max_problem_size": [
+            {
+                "max_query_length": 1024,
+                "max_reference_length": 1024
+            }
+        ],
+        "pe_num": [
+            256
+        ],
+        "blocks": [
+            1,
+            4,
+            8,
+            16,
+            32
+        ],
+        "cu": [
+            1
+        ]
+    },
+    "kernel": {
+        "name": "seq_align_multiple_static",
+        "clock_frequency": 250000000
+    },
+    "design": {
+        "dp-hls_root": ".",
+        "path_params": "kernels/global_affine_1024",
+        "path_frontend": "kernels/global_affine_1024/kernel_global_affine.cpp",
+        "host_program": "src/hosts/host_ocl_global_hbm.cpp",
+        "seq_align_src": "seq_align_multiple_hbm.cpp"
+    },
+    "output_path": "builds/global_affine_1024_hbm",
+    "output_name": "global_affine_1024_hbm",
+    "build": {
+        "build_type": "hw"
+    }
+}

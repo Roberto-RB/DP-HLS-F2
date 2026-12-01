@@ -1,0 +1,475 @@
+
+
+================================================================
+== Vitis HLS Report for 'seq_align_multiple_static'
+================================================================
+* Date:           Wed Jun 24 19:16:31 2026
+
+* Version:        2025.2 (Build 6295257 on Nov 14 2025)
+* Project:        seq_align_multiple_static
+* Solution:       solution (Vitis Kernel Flow Target)
+* Product family: virtexuplusHBM
+* Target device:  xcvu47p-fsvh2892-2-e
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  4.00 ns|  6.759 ns|     1.08 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+----------+----------+-----+-----+---------+
+    |  Latency (cycles) |  Latency (absolute) |  Interval | Pipeline|
+    |   min   |   max   |    min   |    max   | min | max |   Type  |
+    +---------+---------+----------+----------+-----+-----+---------+
+    |        ?|        ?|         ?|         ?|    ?|    ?|       no|
+    +---------+---------+----------+----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        +--------------------------------------------------------------------------+---------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+        |                                                                          |                                                               |  Latency (cycles) |   Latency (absolute)  |  Interval |      Pipeline     |
+        |                                 Instance                                 |                             Module                            |   min   |   max   |    min    |    max    | min | max |        Type       |
+        +--------------------------------------------------------------------------+---------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+        |grp_seq_align_multiple_static_Pipeline_CopyQuerys_fu_408                  |seq_align_multiple_static_Pipeline_CopyQuerys                  |     8273|     8273|  33.092 us|  33.092 us|    0|    0|  loop pipeline stp|
+        |grp_seq_align_multiple_static_Pipeline_CopyReferences_fu_423              |seq_align_multiple_static_Pipeline_CopyReferences              |     8273|     8273|  33.092 us|  33.092 us|    0|    0|  loop pipeline stp|
+        |grp_seq_align_multiple_static_Pipeline_ReadQueryLengths_fu_438            |seq_align_multiple_static_Pipeline_ReadQueryLengths            |       82|       82|   0.328 us|   0.328 us|    0|    0|  loop pipeline stp|
+        |grp_seq_align_multiple_static_Pipeline_ReadReferenceLengths_fu_453        |seq_align_multiple_static_Pipeline_ReadReferenceLengths        |       82|       82|   0.328 us|   0.328 us|    0|    0|  loop pipeline stp|
+        |grp_seq_align_multiple_static_Pipeline_ReadPenalties_fu_468               |seq_align_multiple_static_Pipeline_ReadPenalties               |      106|      106|   0.424 us|   0.424 us|    0|    0|  loop pipeline stp|
+        |grp_AlignStatic_fu_507                                                    |AlignStatic                                                    |        ?|        ?|          ?|          ?|    ?|    ?|                 no|
+        |grp_seq_align_multiple_static_Pipeline_WriteTBP_fu_547                    |seq_align_multiple_static_Pipeline_WriteTBP                    |    16455|    16455|  65.820 us|  65.820 us|    0|    0|  loop pipeline stp|
+        |grp_seq_align_multiple_static_Pipeline_ExtractTracebackCoordinate_fu_562  |seq_align_multiple_static_Pipeline_ExtractTracebackCoordinate  |       87|       87|   0.348 us|   0.348 us|    0|    0|  loop pipeline stp|
+        +--------------------------------------------------------------------------+---------------------------------------------------------------+---------+---------+-----------+-----------+-----+-----+-------------------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++---------------------+---------+------+---------+---------+-----+
+|         Name        | BRAM_18K|  DSP |    FF   |   LUT   | URAM|
++---------------------+---------+------+---------+---------+-----+
+|DSP                  |        -|     -|        -|        -|    -|
+|Expression           |        -|     -|        0|     1497|    -|
+|FIFO                 |        -|     -|        -|        -|    -|
+|Instance             |      550|     2|   138168|   151796|    0|
+|Memory               |        -|     -|      128|     1104|    -|
+|Multiplexer          |        -|     -|        0|      849|    -|
+|Register             |        -|     -|     2197|        -|    -|
++---------------------+---------+------+---------+---------+-----+
+|Total                |      550|     2|   140493|   155246|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available SLR        |     1344|  3008|   869120|   434560|  320|
++---------------------+---------+------+---------+---------+-----+
+|Utilization SLR (%)  |       40|    ~0|       16|       35|    0|
++---------------------+---------+------+---------+---------+-----+
+|Available            |     4032|  9024|  2607360|  1303680|  960|
++---------------------+---------+------+---------+---------+-----+
+|Utilization (%)      |       13|    ~0|        5|       11|    0|
++---------------------+---------+------+---------+---------+-----+
+
++ Detail: 
+    * Instance: 
+    +--------------------------------------------------------------------------+---------------------------------------------------------------+---------+----+-------+--------+-----+
+    |                                 Instance                                 |                             Module                            | BRAM_18K| DSP|   FF  |   LUT  | URAM|
+    +--------------------------------------------------------------------------+---------------------------------------------------------------+---------+----+-------+--------+-----+
+    |grp_AlignStatic_fu_507                                                    |AlignStatic                                                    |      522|   2|  33051|  130945|    0|
+    |HBM0_m_axi_U                                                              |HBM0_m_axi                                                     |        8|   0|   2471|    2142|    0|
+    |HBM1_m_axi_U                                                              |HBM1_m_axi                                                     |        8|   0|   2471|    2142|    0|
+    |HBM2_m_axi_U                                                              |HBM2_m_axi                                                     |        8|   0|   2461|    2128|    0|
+    |control_s_axi_U                                                           |control_s_axi                                                  |        0|   0|    596|    1064|    0|
+    |gmem_m_axi_U                                                              |gmem_m_axi                                                     |        4|   0|    906|    1102|    0|
+    |grp_seq_align_multiple_static_Pipeline_CopyQuerys_fu_408                  |seq_align_multiple_static_Pipeline_CopyQuerys                  |        0|   0|  45158|    1249|    0|
+    |grp_seq_align_multiple_static_Pipeline_CopyReferences_fu_423              |seq_align_multiple_static_Pipeline_CopyReferences              |        0|   0|  45158|    1249|    0|
+    |grp_seq_align_multiple_static_Pipeline_ExtractTracebackCoordinate_fu_562  |seq_align_multiple_static_Pipeline_ExtractTracebackCoordinate  |        0|   0|    497|    1316|    0|
+    |grp_seq_align_multiple_static_Pipeline_ReadPenalties_fu_468               |seq_align_multiple_static_Pipeline_ReadPenalties               |        0|   0|   1411|    2520|    0|
+    |grp_seq_align_multiple_static_Pipeline_ReadQueryLengths_fu_438            |seq_align_multiple_static_Pipeline_ReadQueryLengths            |        0|   0|    668|     672|    0|
+    |grp_seq_align_multiple_static_Pipeline_ReadReferenceLengths_fu_453        |seq_align_multiple_static_Pipeline_ReadReferenceLengths        |        0|   0|    668|     672|    0|
+    |grp_seq_align_multiple_static_Pipeline_WriteTBP_fu_547                    |seq_align_multiple_static_Pipeline_WriteTBP                    |        0|   0|   2652|    4595|    0|
+    +--------------------------------------------------------------------------+---------------------------------------------------------------+---------+----+-------+--------+-----+
+    |Total                                                                     |                                                               |      550|   2| 138168|  151796|    0|
+    +--------------------------------------------------------------------------+---------------------------------------------------------------+---------+----+-------+--------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    +----------------+---------------------------------+---------+----+-----+-----+-------+-----+------+-------------+
+    |     Memory     |              Module             | BRAM_18K| FF | LUT | URAM| Words | Bits| Banks| W*Bits*Banks|
+    +----------------+---------------------------------+---------+----+-----+-----+-------+-----+------+-------------+
+    |querys_b_U      |querys_b_RAM_2P_LUTRAM_1R1W      |        0|  32|  280|    0|   8192|    2|     1|        16384|
+    |references_b_U  |querys_b_RAM_2P_LUTRAM_1R1W      |        0|  32|  280|    0|   8192|    2|     1|        16384|
+    |tb_streams_b_U  |tb_streams_b_RAM_2P_LUTRAM_1R1W  |        0|  64|  544|    0|  16384|    3|     1|        49152|
+    +----------------+---------------------------------+---------+----+-----+-----+-------+-----+------+-------------+
+    |Total           |                                 |        0| 128| 1104|    0|  32768|    7|     3|        81920|
+    +----------------+---------------------------------+---------+----+-----+-----+-------+-----+------+-------------+
+
+    * FIFO: 
+    N/A
+
+    * Expression: 
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |           Variable Name          | Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |add_ln119_1_fu_640_p2             |         +|   0|  0|  71|          64|          12|
+    |add_ln119_2_fu_656_p2             |         +|   0|  0|  71|          64|          12|
+    |add_ln119_3_fu_672_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln119_4_fu_688_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln119_5_fu_704_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln119_6_fu_720_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln119_fu_624_p2               |         +|   0|  0|  71|          64|          11|
+    |add_ln129_1_fu_752_p2             |         +|   0|  0|  71|          64|          12|
+    |add_ln129_2_fu_768_p2             |         +|   0|  0|  71|          64|          12|
+    |add_ln129_3_fu_784_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln129_4_fu_800_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln129_5_fu_816_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln129_6_fu_832_p2             |         +|   0|  0|  71|          64|          13|
+    |add_ln129_fu_736_p2               |         +|   0|  0|  71|          64|          11|
+    |add_ln201_1_fu_1056_p2            |         +|   0|  0|  71|          64|          13|
+    |add_ln201_2_fu_1072_p2            |         +|   0|  0|  71|          64|          13|
+    |add_ln201_3_fu_1088_p2            |         +|   0|  0|  71|          64|          14|
+    |add_ln201_4_fu_1104_p2            |         +|   0|  0|  71|          64|          14|
+    |add_ln201_5_fu_1120_p2            |         +|   0|  0|  71|          64|          14|
+    |add_ln201_6_fu_1136_p2            |         +|   0|  0|  71|          64|          14|
+    |add_ln201_fu_1040_p2              |         +|   0|  0|  71|          64|          12|
+    |ap_block_state1                   |        or|   0|  0|   2|           1|           1|
+    |ap_block_state25_on_subcall_done  |        or|   0|  0|   2|           1|           1|
+    |ap_block_state3_on_subcall_done   |        or|   0|  0|   2|           1|           1|
+    +----------------------------------+----------+----+---+----+------------+------------+
+    |Total                             |          |   0|  0|1497|        1347|         271|
+    +----------------------------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    +------------------------------------------------+-----+-----------+-----+-----------+
+    |                      Name                      | LUT | Input Size| Bits| Total Bits|
+    +------------------------------------------------+-----+-----------+-----+-----------+
+    |HBM0_0_ARVALID                                  |    9|          2|    1|          2|
+    |HBM0_0_RREADY                                   |    9|          2|    1|          2|
+    |HBM1_0_ARVALID                                  |    9|          2|    1|          2|
+    |HBM1_0_RREADY                                   |    9|          2|    1|          2|
+    |HBM2_0_AWVALID                                  |    9|          2|    1|          2|
+    |HBM2_0_BREADY                                   |    9|          2|    1|          2|
+    |HBM2_0_WVALID                                   |    9|          2|    1|          2|
+    |ap_NS_fsm                                       |  129|         26|    1|         26|
+    |ap_done                                         |    9|          2|    1|          2|
+    |gmem_0_ARADDR                                   |   20|          4|   64|        256|
+    |gmem_0_ARLEN                                    |   20|          4|   32|        128|
+    |gmem_0_ARVALID                                  |   20|          4|    1|          4|
+    |gmem_0_AWVALID                                  |    9|          2|    1|          2|
+    |gmem_0_BREADY                                   |    9|          2|    1|          2|
+    |gmem_0_RREADY                                   |   20|          4|    1|          4|
+    |gmem_0_WVALID                                   |    9|          2|    1|          2|
+    |grp_AlignStatic_fu_507_penalties_extend_val     |   49|          9|   16|        144|
+    |grp_AlignStatic_fu_507_penalties_match_val4     |   49|          9|   16|        144|
+    |grp_AlignStatic_fu_507_penalties_mismatch_val3  |   49|          9|   16|        144|
+    |grp_AlignStatic_fu_507_penalties_open_val       |   49|          9|   16|        144|
+    |grp_AlignStatic_fu_507_query_length             |   49|          9|   16|        144|
+    |grp_AlignStatic_fu_507_query_offset             |   49|          9|    3|         27|
+    |grp_AlignStatic_fu_507_reference_length         |   49|          9|   16|        144|
+    |grp_AlignStatic_fu_507_reference_offset         |   49|          9|    3|         27|
+    |grp_AlignStatic_fu_507_tb_out_offset            |   49|          9|    3|         27|
+    |querys_b_ce0                                    |    9|          2|    1|          2|
+    |querys_b_ce1                                    |    9|          2|    1|          2|
+    |querys_b_we1                                    |    9|          2|    1|          2|
+    |references_b_ce0                                |    9|          2|    1|          2|
+    |references_b_ce1                                |    9|          2|    1|          2|
+    |references_b_we1                                |    9|          2|    1|          2|
+    |tb_streams_b_address1                           |   14|          3|   14|         42|
+    |tb_streams_b_ce0                                |    9|          2|    1|          2|
+    |tb_streams_b_ce1                                |   14|          3|    1|          3|
+    |tb_streams_b_we1                                |    9|          2|    1|          2|
+    +------------------------------------------------+-----+-----------+-----+-----------+
+    |Total                                           |  849|        167|  238|       1446|
+    +------------------------------------------------+-----+-----------+-----+-----------+
+
+    * Register: 
+    +---------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |                                          Name                                         | FF | LUT| Bits| Const Bits|
+    +---------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |ap_CS_fsm                                                                              |  25|   0|   25|          0|
+    |ap_done_reg                                                                            |   1|   0|    1|          0|
+    |ap_rst_n_inv                                                                           |   1|   0|    1|          0|
+    |ap_rst_reg_1                                                                           |   1|   0|    1|          0|
+    |ap_rst_reg_2                                                                           |   1|   0|    1|          0|
+    |grp_AlignStatic_fu_507_ap_start_reg                                                    |   1|   0|    1|          0|
+    |grp_seq_align_multiple_static_Pipeline_CopyQuerys_fu_408_ap_start_reg                  |   1|   0|    1|          0|
+    |grp_seq_align_multiple_static_Pipeline_CopyReferences_fu_423_ap_start_reg              |   1|   0|    1|          0|
+    |grp_seq_align_multiple_static_Pipeline_ExtractTracebackCoordinate_fu_562_ap_start_reg  |   1|   0|    1|          0|
+    |grp_seq_align_multiple_static_Pipeline_ReadPenalties_fu_468_ap_start_reg               |   1|   0|    1|          0|
+    |grp_seq_align_multiple_static_Pipeline_ReadQueryLengths_fu_438_ap_start_reg            |   1|   0|    1|          0|
+    |grp_seq_align_multiple_static_Pipeline_ReadReferenceLengths_fu_453_ap_start_reg        |   1|   0|    1|          0|
+    |grp_seq_align_multiple_static_Pipeline_WriteTBP_fu_547_ap_start_reg                    |   1|   0|    1|          0|
+    |penalties_read_reg_1173                                                                |  64|   0|   64|          0|
+    |query_lengths_read_reg_1183                                                            |  64|   0|   64|          0|
+    |querys_read_reg_1199                                                                   |  64|   0|   64|          0|
+    |reference_lengths_read_reg_1178                                                        |  64|   0|   64|          0|
+    |references_read_reg_1188                                                               |  64|   0|   64|          0|
+    |tb_is_b_1_reg_1629                                                                     |  16|   0|   16|          0|
+    |tb_is_b_2_reg_1657                                                                     |  16|   0|   16|          0|
+    |tb_is_b_3_reg_1685                                                                     |  16|   0|   16|          0|
+    |tb_is_b_4_reg_1713                                                                     |  16|   0|   16|          0|
+    |tb_is_b_5_reg_1741                                                                     |  16|   0|   16|          0|
+    |tb_is_b_6_reg_1769                                                                     |  16|   0|   16|          0|
+    |tb_is_b_7_reg_1797                                                                     |  16|   0|   16|          0|
+    |tb_is_b_reg_1601                                                                       |  16|   0|   16|          0|
+    |tb_is_read_reg_1168                                                                    |  64|   0|   64|          0|
+    |tb_js_b_1_reg_1634                                                                     |  16|   0|   16|          0|
+    |tb_js_b_2_reg_1662                                                                     |  16|   0|   16|          0|
+    |tb_js_b_3_reg_1690                                                                     |  16|   0|   16|          0|
+    |tb_js_b_4_reg_1718                                                                     |  16|   0|   16|          0|
+    |tb_js_b_5_reg_1746                                                                     |  16|   0|   16|          0|
+    |tb_js_b_6_reg_1774                                                                     |  16|   0|   16|          0|
+    |tb_js_b_7_reg_1802                                                                     |  16|   0|   16|          0|
+    |tb_js_b_reg_1606                                                                       |  16|   0|   16|          0|
+    |tb_js_read_reg_1163                                                                    |  64|   0|   64|          0|
+    |tb_streams_read_reg_1152                                                               |  64|   0|   64|          0|
+    |trunc_ln119_1_reg_1513                                                                 |  58|   0|   58|          0|
+    |trunc_ln119_2_reg_1518                                                                 |  58|   0|   58|          0|
+    |trunc_ln119_3_reg_1523                                                                 |  58|   0|   58|          0|
+    |trunc_ln119_4_reg_1528                                                                 |  58|   0|   58|          0|
+    |trunc_ln119_5_reg_1533                                                                 |  58|   0|   58|          0|
+    |trunc_ln119_6_reg_1538                                                                 |  58|   0|   58|          0|
+    |trunc_ln119_7_reg_1543                                                                 |  58|   0|   58|          0|
+    |trunc_ln129_1_reg_1548                                                                 |  58|   0|   58|          0|
+    |trunc_ln129_2_reg_1553                                                                 |  58|   0|   58|          0|
+    |trunc_ln129_3_reg_1558                                                                 |  58|   0|   58|          0|
+    |trunc_ln129_4_reg_1563                                                                 |  58|   0|   58|          0|
+    |trunc_ln129_5_reg_1568                                                                 |  58|   0|   58|          0|
+    |trunc_ln129_6_reg_1573                                                                 |  58|   0|   58|          0|
+    |trunc_ln129_7_reg_1578                                                                 |  58|   0|   58|          0|
+    |trunc_ln1_reg_1503                                                                     |  58|   0|   58|          0|
+    |trunc_ln201_1_reg_1807                                                                 |  58|   0|   58|          0|
+    |trunc_ln201_2_reg_1812                                                                 |  58|   0|   58|          0|
+    |trunc_ln201_3_reg_1817                                                                 |  58|   0|   58|          0|
+    |trunc_ln201_4_reg_1822                                                                 |  58|   0|   58|          0|
+    |trunc_ln201_5_reg_1827                                                                 |  58|   0|   58|          0|
+    |trunc_ln201_6_reg_1832                                                                 |  58|   0|   58|          0|
+    |trunc_ln201_7_reg_1837                                                                 |  58|   0|   58|          0|
+    |trunc_ln6_reg_1508                                                                     |  58|   0|   58|          0|
+    |trunc_ln_reg_1498                                                                      |  58|   0|   58|          0|
+    +---------------------------------------------------------------------------------------+----+----+-----+-----------+
+    |Total                                                                                  |2197|   0| 2197|          0|
+    +---------------------------------------------------------------------------------------+----+----+-----+-----------+
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-----------------------+-----+-----+---------------+---------------------------+--------------+
+|       RTL Ports       | Dir | Bits|    Protocol   |       Source Object       |    C Type    |
++-----------------------+-----+-----+---------------+---------------------------+--------------+
+|s_axi_control_AWVALID  |   in|    1|          s_axi|                    control|        scalar|
+|s_axi_control_AWREADY  |  out|    1|          s_axi|                    control|        scalar|
+|s_axi_control_AWADDR   |   in|    7|          s_axi|                    control|        scalar|
+|s_axi_control_WVALID   |   in|    1|          s_axi|                    control|        scalar|
+|s_axi_control_WREADY   |  out|    1|          s_axi|                    control|        scalar|
+|s_axi_control_WDATA    |   in|   32|          s_axi|                    control|        scalar|
+|s_axi_control_WSTRB    |   in|    4|          s_axi|                    control|        scalar|
+|s_axi_control_ARVALID  |   in|    1|          s_axi|                    control|        scalar|
+|s_axi_control_ARREADY  |  out|    1|          s_axi|                    control|        scalar|
+|s_axi_control_ARADDR   |   in|    7|          s_axi|                    control|        scalar|
+|s_axi_control_RVALID   |  out|    1|          s_axi|                    control|        scalar|
+|s_axi_control_RREADY   |   in|    1|          s_axi|                    control|        scalar|
+|s_axi_control_RDATA    |  out|   32|          s_axi|                    control|        scalar|
+|s_axi_control_RRESP    |  out|    2|          s_axi|                    control|        scalar|
+|s_axi_control_BVALID   |  out|    1|          s_axi|                    control|        scalar|
+|s_axi_control_BREADY   |   in|    1|          s_axi|                    control|        scalar|
+|s_axi_control_BRESP    |  out|    2|          s_axi|                    control|        scalar|
+|ap_clk                 |   in|    1|  ap_ctrl_chain|  seq_align_multiple_static|  return value|
+|ap_rst_n               |   in|    1|  ap_ctrl_chain|  seq_align_multiple_static|  return value|
+|interrupt              |  out|    1|  ap_ctrl_chain|  seq_align_multiple_static|  return value|
+|m_axi_HBM0_AWVALID     |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWREADY     |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWADDR      |  out|   64|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWID        |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWLEN       |  out|    8|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWSIZE      |  out|    3|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWBURST     |  out|    2|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWLOCK      |  out|    2|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWCACHE     |  out|    4|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWPROT      |  out|    3|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWQOS       |  out|    4|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWREGION    |  out|    4|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_AWUSER      |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_WVALID      |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_WREADY      |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_WDATA       |  out|  512|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_WSTRB       |  out|   64|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_WLAST       |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_WID         |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_WUSER       |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARVALID     |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARREADY     |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARADDR      |  out|   64|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARID        |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARLEN       |  out|    8|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARSIZE      |  out|    3|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARBURST     |  out|    2|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARLOCK      |  out|    2|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARCACHE     |  out|    4|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARPROT      |  out|    3|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARQOS       |  out|    4|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARREGION    |  out|    4|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_ARUSER      |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_RVALID      |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_RREADY      |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_RDATA       |   in|  512|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_RLAST       |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_RID         |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_RUSER       |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_RRESP       |   in|    2|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_BVALID      |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_BREADY      |  out|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_BRESP       |   in|    2|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_BID         |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM0_BUSER       |   in|    1|          m_axi|                       HBM0|       pointer|
+|m_axi_HBM1_AWVALID     |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWREADY     |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWADDR      |  out|   64|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWID        |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWLEN       |  out|    8|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWSIZE      |  out|    3|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWBURST     |  out|    2|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWLOCK      |  out|    2|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWCACHE     |  out|    4|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWPROT      |  out|    3|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWQOS       |  out|    4|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWREGION    |  out|    4|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_AWUSER      |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_WVALID      |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_WREADY      |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_WDATA       |  out|  512|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_WSTRB       |  out|   64|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_WLAST       |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_WID         |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_WUSER       |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARVALID     |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARREADY     |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARADDR      |  out|   64|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARID        |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARLEN       |  out|    8|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARSIZE      |  out|    3|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARBURST     |  out|    2|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARLOCK      |  out|    2|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARCACHE     |  out|    4|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARPROT      |  out|    3|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARQOS       |  out|    4|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARREGION    |  out|    4|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_ARUSER      |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_RVALID      |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_RREADY      |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_RDATA       |   in|  512|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_RLAST       |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_RID         |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_RUSER       |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_RRESP       |   in|    2|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_BVALID      |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_BREADY      |  out|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_BRESP       |   in|    2|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_BID         |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_HBM1_BUSER       |   in|    1|          m_axi|                       HBM1|       pointer|
+|m_axi_gmem_AWVALID     |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWREADY     |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWADDR      |  out|   64|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWID        |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWLEN       |  out|    8|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWSIZE      |  out|    3|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWBURST     |  out|    2|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWLOCK      |  out|    2|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWCACHE     |  out|    4|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWPROT      |  out|    3|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWQOS       |  out|    4|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWREGION    |  out|    4|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_AWUSER      |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_WVALID      |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_WREADY      |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_WDATA       |  out|  128|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_WSTRB       |  out|   16|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_WLAST       |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_WID         |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_WUSER       |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARVALID     |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARREADY     |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARADDR      |  out|   64|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARID        |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARLEN       |  out|    8|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARSIZE      |  out|    3|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARBURST     |  out|    2|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARLOCK      |  out|    2|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARCACHE     |  out|    4|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARPROT      |  out|    3|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARQOS       |  out|    4|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARREGION    |  out|    4|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_ARUSER      |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_RVALID      |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_RREADY      |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_RDATA       |   in|  128|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_RLAST       |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_RID         |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_RUSER       |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_RRESP       |   in|    2|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_BVALID      |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_BREADY      |  out|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_BRESP       |   in|    2|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_BID         |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_gmem_BUSER       |   in|    1|          m_axi|                       gmem|       pointer|
+|m_axi_HBM2_AWVALID     |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWREADY     |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWADDR      |  out|   64|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWID        |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWLEN       |  out|    8|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWSIZE      |  out|    3|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWBURST     |  out|    2|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWLOCK      |  out|    2|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWCACHE     |  out|    4|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWPROT      |  out|    3|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWQOS       |  out|    4|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWREGION    |  out|    4|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_AWUSER      |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_WVALID      |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_WREADY      |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_WDATA       |  out|  512|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_WSTRB       |  out|   64|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_WLAST       |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_WID         |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_WUSER       |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARVALID     |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARREADY     |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARADDR      |  out|   64|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARID        |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARLEN       |  out|    8|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARSIZE      |  out|    3|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARBURST     |  out|    2|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARLOCK      |  out|    2|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARCACHE     |  out|    4|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARPROT      |  out|    3|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARQOS       |  out|    4|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARREGION    |  out|    4|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_ARUSER      |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_RVALID      |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_RREADY      |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_RDATA       |   in|  512|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_RLAST       |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_RID         |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_RUSER       |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_RRESP       |   in|    2|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_BVALID      |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_BREADY      |  out|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_BRESP       |   in|    2|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_BID         |   in|    1|          m_axi|                       HBM2|       pointer|
+|m_axi_HBM2_BUSER       |   in|    1|          m_axi|                       HBM2|       pointer|
++-----------------------+-----+-----+---------------+---------------------------+--------------+
+

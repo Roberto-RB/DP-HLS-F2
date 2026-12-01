@@ -24,7 +24,7 @@ HOST_SRCS += {{ host_path }} ${DHR}/src/host_utils.cpp ${DHR}/include/host_utils
 CXXFLAGS += -I{{ params_folder_path }} -I${DHR}/include ${PARAMS_FLAGS}
 VPP_FLAGS += --hls.clock {{ clock_frequency }}Hz:{{ kernel_name }} -I{{ params_folder_path }} -I${DHR}/include ${PARAMS_FLAGS}
 KERNEL_FRONTEND = {{ kernel_frontend_path }}
-KERNEL_SRCS = ${DHR}/src/seq_align_multiple.cpp ${DHR}/src/align.cpp ${DHR}/src/utils.cpp ${DHR}/src/traceback.cpp ${DHR}/src/pe.cpp ${KERNEL_FRONTEND}
+KERNEL_SRCS = ${DHR}/src/{{ seq_align_src }} ${DHR}/src/align.cpp ${DHR}/src/utils.cpp ${DHR}/src/traceback.cpp ${DHR}/src/pe.cpp ${KERNEL_FRONTEND}
 
 help::
 	$(ECHO) "Makefile Usage:"
@@ -146,7 +146,7 @@ $(TEMP_DIR)/seq_align_kernel.xo: ${KERNEL_SRCS}
 $(BUILD_DIR)/seq_align_kernel.xclbin: $(TEMP_DIR)/seq_align_kernel.xo
 	mkdir -p $(BUILD_DIR)
 ifeq ($(HOST_ARCH), x86)  # Added --config flag to create multiple kernels in the binary
-	$(VPP) $(VPP_FLAGS) -l $(VPP_LDFLAGS) --temp_dir $(TEMP_DIR) -o'$(BUILD_DIR)/seq_align_kernel.link.xclbin' --connectivity.nk {{ kernel_name }}:{{ number_of_kernels }} $(+)
+	$(VPP) $(VPP_FLAGS) -l $(VPP_LDFLAGS) --temp_dir $(TEMP_DIR) -o'$(BUILD_DIR)/seq_align_kernel.link.xclbin' --connectivity.nk {{ kernel_name }}:{{ number_of_kernels }} {% if 'hbm' in seq_align_src %}{% for i in range(number_of_kernels) %}--connectivity.sp {{ kernel_name }}_{{ i+1 }}.querys:HBM[{{ i*6 }}] --connectivity.sp {{ kernel_name }}_{{ i+1 }}.references:HBM[{{ i*6+1 }}] --connectivity.sp {{ kernel_name }}_{{ i+1 }}.tb_streams:HBM[{{ i*6+2 }}:{{ i*6+5 }}] {% endfor %}{% endif %}$(+)
 	$(VPP) -p $(BUILD_DIR)/seq_align_kernel.link.xclbin -t $(TARGET) --platform $(PLATFORM) --package.out_dir $(PACKAGE_OUT) -o $(BUILD_DIR)/seq_align_kernel.xclbin
 else
 	$(VPP) $(VPP_FLAGS) -l $(VPP_LDFLAGS) --temp_dir $(TEMP_DIR) -o'$(BUILD_DIR)/seq_align_kernel.xclbin' $(+)
@@ -155,7 +155,7 @@ endif
 ############################## Setting Rules for Host (Building Host Executable) ##############################
 $(EXECUTABLE): $(HOST_SRCS) | check-xrt
 # I added this
-		$(CXX) -o $@ $^ $(CXXFLAGS) $(LDFLAGS) -I/opt/Xilinx/Vitis_HLS/2021.2/include -I"./include"
+		$(CXX) -o $@ $^ $(CXXFLAGS) $(LDFLAGS) -I$(XILINX_HLS)/include -I"./include"
 
 emconfig:$(EMCONFIG_DIR)/emconfig.json
 $(EMCONFIG_DIR)/emconfig.json:

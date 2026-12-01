@@ -1,0 +1,33 @@
+dir,kind,variant,n_pe,n_b,n_k,max_q,max_r,paper_item,note
+global_affine_1024_1024_1024_256_1_1,link,original,256,1,1,1024,1024,table1; energy,
+global_affine_1024_1024_1024_256_1_2,link,original,256,2,1,1024,1024,energy,
+global_affine_1024_1024_1024_256_1_4,link,original,256,4,1,1024,1024,table1; energy,
+global_affine_1024_1024_1024_256_1_8,link,original,256,8,1,1024,1024,table1,fails (UTLZ-1)
+global_affine_1024_1024_1024_256_1_16,link,original,256,16,1,1024,1024,table1,fails (UTLZ-1)
+global_affine_1024_hbm_1024_1024_256_1_1,link,hbm,256,1,1,1024,1024,table1,
+global_affine_1024_hbm_1024_1024_256_1_4,link,hbm,256,4,1,1024,1024,table1,
+global_affine_1024_hbm_1024_1024_256_1_8,link,hbm,256,8,1,1024,1024,table1; energy,
+global_affine_1024_hbm_1024_1024_256_1_16,link,hbm,256,16,1,1024,1024,table1; table2; energy,
+global_affine_1024_hbm_1024_1024_256_1_32,link,hbm,256,32,1,1024,1024,table1; energy,
+global_affine_hbm_cu4_1024_1024_256_4_16,link,hbm,256,16,4,1024,1024,table2; energy,
+global_affine_hbm_maxq_2048_2048_256_1_16,link,hbm,256,16,1,2048,2048,energy,
+ddr0_control/nb1_ddr,link,original_ddr0,256,1,1,1024,1024,ddr0 control,re-link of the N_B=1 .xo to DDR[0] (evidence only)
+ddr0_control/nb4_ddr,link,original_ddr0,256,4,1,1024,1024,ddr0 control,re-link of the N_B=4 .xo to DDR[0] (evidence only)
+ddr0_control/nb8_ddr,link,original_ddr0,256,8,1,1024,1024,ddr0 control,re-link of the N_B=8 .xo to DDR[0] (evidence only)
+ddr0_control/nb1_ctrl,link,original_hbm0_relink,256,1,1,1024,1024,ddr0 control,re-link of the N_B=1 .xo to HBM[0] (repeatability; evidence only)
+power/power_ddr4_nb1.rpt,power,original,256,1,1,1024,1024,energy,file name says ddr4 but the build is the Original linked to HBM[0]
+power/power_ddr4_nb2.rpt,power,original,256,2,1,1024,1024,energy,file name says ddr4 but the build is the Original linked to HBM[0]
+power/power_ddr4_nb4.rpt,power,original,256,4,1,1024,1024,energy,file name says ddr4 but the build is the Original linked to HBM[0]
+power/power_hbm_nb8.rpt,power,hbm,256,8,1,1024,1024,energy,
+power/power_hbm_nb16.rpt,power,hbm,256,16,1,1024,1024,table2; energy,
+power/power_hbm_nb32.rpt,power,hbm,256,32,1,1024,1024,energy,
+power/power_hbm_maxq2048.rpt,power,hbm,256,16,1,2048,2048,energy,
+power/power_hbm_cu4.rpt,power,hbm,256,16,4,1024,1024,table2; energy,
+cosim_pe256_nb1_original,cosim,original,256,1,1,1024,1024,cosim,run cosim_pe256_nb1_original
+cosim_pe256_nb16_original,cosim,original,256,16,1,1024,1024,cosim,run cosim_pe256_nb16_original (16 replicated blocks)
+cosim_pe32_nb1_original,cosim,original,32,1,1,256,256,cosim,run cosim_pe32_nb1_original; reference report produced with #pragma HLS UNROLL on the copy loops (not in these sources; no effect with N_B=1)
+cosim_pe32_nb16_original,cosim,original,32,16,1,256,256,cosim,reference report from a run on xcvu9p at 4 ns; run cosim_pe32_nb16_original (xcvu47p at 6.35 ns) gave the same cycle count
+cosim_pe32_nb1_hbm,cosim,hbm,32,1,1,256,256,cosim,run cosim_pe32_nb1_hbm
+cosim_pe32_nb16_hbm,cosim,hbm,32,16,1,256,256,cosim,run cosim_pe32_nb16_hbm
+synth_pe32_nb4_original,synth,original,32,4,1,256,256,partition,run synth_pe32_nb4_original; reference report produced with #pragma HLS UNROLL on the copy loops; re-run with these sources on 2026-12-01 gave the same RAMB18 count
+synth_pe32_nb4_control,synth,control,32,4,1,256,256,partition,run synth_pe32_nb4_control; reference report produced with #pragma HLS UNROLL on the copy loops; re-run with these sources on 2026-12-01 gave the same RAMB18 count
